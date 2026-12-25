@@ -1,0 +1,91 @@
+
+<header class="header">
+  <div class="header__top">
+    <a routerLink="/" class="header__logo">
+      jiggy<span>®</span>
+    </a>
+
+    <div class="header__meta">
+      <span class="header__dot"></span>
+      <span>PERSONAL PORTFOLIO</span>
+      <span class="header__year">© 2026</span>
+    </div>
+
+    <div class="header__tag">
+      FRONTEND DEVELOPER
+    </div>
+  </div>
+
+  <div class="header__main">
+    <div class="header__intro">
+      <span class="header__eyebrow">WELCOME TO MY LITTLE CORNER OF THE WEB</span>
+
+      <h1>
+        NOT HERE TO
+        <span>BLEND IN<span class="header__period">.</span></span>
+      </h1>
+
+      <p>
+        I design and build digital experiences,
+        one line of code at a time.
+      </p>
+
+      <a routerLink="/projects" class="header__explore">
+        EXPLORE MY WORK
+        <span>↗</span>
+      </a>
+    </div>
+
+    <div class="header__graphic">
+      <span class="header__graphic-star">✳</span>
+      <span class="header__graphic-text">THINK<br>MAKE<br>REPEAT.</span>
+      <span class="header__graphic-number">01—04</span>
+    </div>
+  </div>
+
+  <div class="header__bottom">
+    <nav class="header__nav"
+         [class.header__nav--open]="menuOpen()">
+
+      <a routerLink="/"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }"
+         (click)="closeMenu()">
+        <span>01</span> HOME
+      </a>
+
+      <a routerLink="/projects"
+         routerLinkActive="active"
+         (click)="closeMenu()">
+        <span>02</span> PROJECTS
+      </a>
+
+      <a routerLink="/about"
+         routerLinkActive="active"
+         (click)="closeMenu()">
+        <span>03</span> ABOUT
+      </a>
+
+      <a routerLink="/contact"
+         routerLinkActive="active"
+         (click)="closeMenu()">
+        <span>04</span> CONTACT
+      </a>
+    </nav>
+
+    <button
+      class="header__menu"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen()"
+      aria-label="Toggle navigation">
+      <span>{{ menuOpen() ? 'CLOSE' : 'MENU' }}</span>
+      <span class="header__menu-icon">
+        {{ menuOpen() ? '×' : '+' }}
+      </span>
+    </button>
+
+    <span class="header__bottom-note">
+      SCROLL AROUND ↓
+    </span>
+  </div>
+</header>
