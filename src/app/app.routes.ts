@@ -30,4 +30,8 @@ export const routes: Routes = [
     ],
   },
   { path: 'about', loadComponent: () => import('./pages/about/about').then((p) => p.About) },
+  {
+    path: 'contact',
+    loadComponent: () => import('./pages/contact/contact').then((p) => p.Contact),
+  },
 ];

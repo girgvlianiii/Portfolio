@@ -1,0 +1,199 @@
+<main class="contact-page">
+  <!-- HERO -->
+  <section class="contact-hero container">
+    <div class="contact-topline">
+      <span>JIGGY® / GET IN TOUCH</span>
+      <span>01 — LET'S CONNECT</span>
+    </div>
+
+    <div class="contact-hero-content">
+      <div class="contact-heading" appScrollReveal>
+        <span class="eyebrow">HAVE SOMETHING IN MIND?</span>
+
+        <h1>
+          LET'S MAKE<br />
+          SOMETHING<br />
+          <span>HAPPEN.</span>
+          <span class="heading-star">✳</span>
+        </h1>
+      </div>
+
+      <div class="contact-side" appScrollReveal>
+        <div class="availability">
+          <span class="availability-dot"></span>
+          <span>OPEN TO OPPORTUNITIES</span>
+        </div>
+
+        <p>
+          Looking for a frontend developer, have an interesting idea, or simply want to say hello?
+          My inbox is open.
+        </p>
+
+        <span class="side-note"> GOOD CONVERSATIONS START SOMEWHERE ↙ </span>
+      </div>
+    </div>
+
+    <div class="contact-hero-bottom">
+      <span>TBILISI, GEORGIA</span>
+      <span>SCROLL TO CONNECT ↓</span>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="contact-main container">
+    <!-- DIRECT CONTACT -->
+    <div class="contact-info" appScrollReveal>
+      <span class="section-label">01 / DIRECT CONTACT</span>
+
+      <h2>THE BEST WAY<br />TO REACH ME.</h2>
+
+      <p>
+        For opportunities, collaborations or just a conversation about development, feel free to
+        reach out.
+      </p>
+
+      <a class="email-link" href="mailto:girgvlianiii1@gmail.com">
+        <span>GIRGVLIANIII1@GMAIL.COM</span>
+        <span>↗</span>
+      </a>
+
+      <div class="social-links">
+        <a
+          href="https://www.linkedin.com/in/grigol-girgvliani"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LINKEDIN <span>↗</span>
+        </a>
+
+        <a href="https://github.com/girgvlianiii" target="_blank" rel="noopener noreferrer">
+          GITHUB <span>↗</span>
+        </a>
+      </div>
+
+      <div class="contact-sticker">
+        <span>NO FORMALITIES.</span>
+        <strong>JUST SAY<br />HELLO!</strong>
+        <span>✳</span>
+      </div>
+    </div>
+
+    <!-- MESSAGE FORM -->
+    <div class="contact-form-wrapper" appScrollReveal>
+      <div class="form-heading">
+        <span class="section-label">02 / SEND A MESSAGE</span>
+        <h2>DROP ME<br />A LINE<span>.</span></h2>
+      </div>
+
+      <form class="contact-form" [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+        <!-- NAME -->
+        <label for="name">YOUR NAME</label>
+
+        <input
+          id="name"
+          type="text"
+          formControlName="name"
+          placeholder="What should I call you?"
+          autocomplete="name"
+          [class.invalid]="contactForm.get('name')?.invalid && contactForm.get('name')?.touched"
+        />
+
+        @if (contactForm.get('name')?.hasError('required') && contactForm.get('name')?.touched) {
+          <span class="field-error" role="alert"> Please enter your name. </span>
+        }
+
+        <!-- EMAIL -->
+        <label for="email">YOUR EMAIL</label>
+
+        <input
+          id="email"
+          type="email"
+          formControlName="email"
+          placeholder="Where can I reach you?"
+          autocomplete="email"
+          [class.invalid]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched"
+        />
+
+        @if (contactForm.get('email')?.hasError('required') && contactForm.get('email')?.touched) {
+          <span class="field-error" role="alert"> Please enter your email. </span>
+        }
+
+        @if (contactForm.get('email')?.hasError('email') && contactForm.get('email')?.touched) {
+          <span class="field-error" role="alert"> Please enter a valid email address. </span>
+        }
+
+        <!-- SUBJECT -->
+        <label for="subject">SUBJECT</label>
+
+        <input
+          id="subject"
+          type="text"
+          formControlName="title"
+          placeholder="What's this about?"
+          [class.invalid]="contactForm.get('title')?.invalid && contactForm.get('title')?.touched"
+        />
+
+        @if (contactForm.get('title')?.hasError('required') && contactForm.get('title')?.touched) {
+          <span class="field-error" role="alert"> Please enter a subject. </span>
+        }
+
+        <!-- MESSAGE -->
+        <label for="message">YOUR MESSAGE</label>
+
+        <textarea
+          id="message"
+          formControlName="message"
+          rows="5"
+          placeholder="Tell me a little about it..."
+          [class.invalid]="
+            contactForm.get('message')?.invalid && contactForm.get('message')?.touched
+          "
+        ></textarea>
+
+        @if (
+          contactForm.get('message')?.hasError('required') && contactForm.get('message')?.touched
+        ) {
+          <span class="field-error" role="alert"> Please write a message. </span>
+        }
+
+        <!-- SUBMIT -->
+        <button type="submit" class="submit-button" [disabled]="isSending">
+          <span>
+            {{ isSending ? 'SENDING...' : 'SEND MESSAGE' }}
+          </span>
+
+          <span class="submit-arrow">
+            {{ isSending ? '...' : '↗' }}
+          </span>
+        </button>
+
+        <!-- SUCCESS / ERROR -->
+        @if (successMessage) {
+          <p class="form-feedback success-message" role="status">
+            {{ successMessage }}
+          </p>
+        }
+
+        @if (errorMessage) {
+          <p class="form-feedback error-message" role="alert">
+            {{ errorMessage }}
+          </p>
+        }
+
+        <p class="form-note">HAVE A GREAT IDEA? I'M ALL EARS.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="contact-bottom container" appScrollReveal>
+    <span>THAT'S ALL FOR NOW.</span>
+
+    <h2>
+      SEE YOU<br />
+      <span>AROUND.</span>
+    </h2>
+
+    <a routerLink="/projects">EXPLORE MY WORK ↗</a>
+  </section>
+</main>
