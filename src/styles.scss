@@ -178,7 +178,8 @@ h6 {
 
 /* Scroll reveal */
 
-[data-reveal] {
+[data-reveal],
+[appScrollReveal] {
   opacity: 0;
   transform: translateY(45px);
   transition:
@@ -198,13 +199,15 @@ h6 {
   transform: scale(0.92);
 }
 
-[data-reveal].is-visible {
+[data-reveal].is-visible,
+[appScrollReveal].is-visible {
   opacity: 1;
   transform: translate(0) scale(1);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-reveal] {
+  [data-reveal],
+  [appScrollReveal] {
     opacity: 1;
     transform: none;
     transition: none;

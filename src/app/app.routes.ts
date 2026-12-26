@@ -29,4 +29,5 @@ export const routes: Routes = [
       },
     ],
   },
+  { path: 'about', loadComponent: () => import('./pages/about/about').then((p) => p.About) },
 ];
