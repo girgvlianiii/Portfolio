@@ -3,17 +3,17 @@
 
   <!-- INTRO -->
   <section class="projects-intro container">
-    <div class="intro-top">
+    <div class="intro-top" appScrollReveal data-reveal="left">
       <span>PORTFOLIO / 2026</span>
       <span>04 SELECTED PROJECTS</span>
     </div>
 
-    <h1>
+    <h1 appScrollReveal>
       SELECTED
       <span>WORK<span class="period">.</span></span>
     </h1>
 
-    <div class="intro-bottom">
+    <div class="intro-bottom" appScrollReveal data-reveal="right">
       <p>A collection of things I've designed, built, broken, and made better.</p>
       <span>SCROLL TO EXPLORE ↓</span>
     </div>
@@ -21,12 +21,16 @@
 
   <!-- FEATURED PROJECT -->
   <section class="featured container">
-    <div class="section-label">
+    <div class="section-label" appScrollReveal data-reveal="left">
       <span>01 / FEATURED PROJECT</span>
       <span>HOTEL BOOKING PLATFORM</span>
     </div>
 
-    <a routerLink="/projects/ji-lodge" class="featured-card">
+    <a routerLink="/projects/ji-lodge"
+       class="featured-card"
+       appScrollReveal
+       data-reveal="scale">
+
       <div class="featured-visual">
         <div class="featured-top">
           <span>jiLodge®</span>
@@ -61,7 +65,7 @@
 
   <!-- PROJECT ARCHIVE -->
   <section class="archive container">
-    <div class="section-label">
+    <div class="section-label" appScrollReveal data-reveal="left">
       <span>02 / THE ARCHIVE</span>
       <span>MORE THINGS I'VE BUILT</span>
     </div>
@@ -69,7 +73,11 @@
     <div class="archive-grid">
 
       <!-- JITECH -->
-      <a routerLink="/projects/ji-tech" class="archive-card tech-card">
+      <a routerLink="/projects/ji-tech"
+         class="archive-card tech-card"
+         appScrollReveal
+         data-reveal="scale">
+
         <div class="archive-visual tech-visual">
           <span class="project-number">02</span>
           <span class="tech-word">jiTECH<span>®</span></span>
@@ -87,7 +95,11 @@
       </a>
 
       <!-- JIRAILS -->
-      <a routerLink="/projects/ji-rails" class="archive-card rails-card">
+      <a routerLink="/projects/ji-rails"
+         class="archive-card rails-card"
+         appScrollReveal
+         data-reveal="scale">
+
         <div class="archive-visual rails-visual">
           <span class="project-number">03</span>
           <span class="rails-word">jiRAILS<span>®</span></span>
@@ -106,7 +118,10 @@
       </a>
 
       <!-- JIWOK -->
-      <article class="archive-card wok-card">
+      <article class="archive-card wok-card"
+               appScrollReveal
+               data-reveal="scale">
+
         <div class="archive-visual wok-visual">
           <span class="project-number">04</span>
           <span class="wok-word">jiWOK<span>®</span></span>
@@ -129,7 +144,7 @@
 
   <!-- CONTACT CTA -->
   <section class="projects-cta container">
-    <div class="cta-inner">
+    <div class="cta-inner" appScrollReveal data-reveal="scale">
       <span>HAVE AN IDEA?</span>
       <h2>LET'S MAKE<br />SOMETHING <em>GOOD.</em></h2>
       <a routerLink="/contact">GET IN TOUCH ↗</a>

@@ -1,3 +1,4 @@
+
 :host {
   display: block;
 }
@@ -124,6 +125,8 @@
   color: var(--color-blue);
   font-family: Georgia, serif;
   font-weight: 400;
+  display: inline-block;
+  animation: text-drift 4s ease-in-out infinite;
 }
 
 .lodge-circle {
@@ -297,7 +300,7 @@
   right: 15%;
   top: 15%;
   font-size: 5rem;
-  animation: wok-spin 15s linear infinite;
+  animation: wok-motion 3.5s ease-in-out infinite;
 }
 
 .coming-soon {
@@ -370,9 +373,76 @@
   transform: translateY(-4px) rotate(-2deg);
 }
 
-@keyframes wok-spin {
-  to {
-    transform: rotate(360deg);
+// DECORATIVE KEYFRAMES
+
+@keyframes wok-motion {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-16px) rotate(180deg);
+  }
+}
+
+@keyframes text-drift {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(12px);
+  }
+}
+
+// PLAYFUL INTERACTIONS
+
+@keyframes arrow-bounce {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(7px, -7px);
+  }
+}
+
+.archive-card:hover .visual-arrow {
+  animation: arrow-bounce 600ms ease-in-out infinite;
+}
+
+.tech-word {
+  transition: transform 400ms var(--ease-smooth);
+}
+
+.tech-card:hover .tech-word {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+.rails-word {
+  transition: transform 400ms var(--ease-smooth);
+}
+
+.rails-card:hover .rails-word {
+  transform: translateX(12px);
+}
+
+.wok-card:hover .wok-symbol {
+  animation-duration: 1s;
+}
+
+// SCROLL REVEAL STAGGER
+
+.archive-grid {
+  .archive-card:nth-child(2) {
+    transition-delay: 120ms;
+  }
+
+  .archive-card:nth-child(3) {
+    transition-delay: 240ms;
   }
 }
 
@@ -451,148 +521,14 @@
   }
 }
 
-// ENTRANCE ANIMATIONS
+// REDUCED MOTION
 
-@keyframes reveal-up {
-  from {
-    opacity: 0;
-    transform: translateY(45px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes reveal-left {
-  from {
-    opacity: 0;
-    transform: translateX(-50px) rotate(-3deg);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0) rotate(0);
-  }
-}
-
-.projects-intro h1 {
-  animation: reveal-left 900ms var(--ease-smooth) both;
-}
-
-.intro-bottom {
-  animation: reveal-up 800ms 200ms var(--ease-smooth) both;
-}
-
-.featured-card {
-  animation: reveal-up 900ms 300ms var(--ease-smooth) both;
-}
-
-.archive-card {
-  animation: reveal-up 800ms var(--ease-smooth) both;
-}
-
-.archive-card:nth-child(2) {
-  animation-delay: 150ms;
-}
-
-.archive-card:nth-child(3) {
-  animation-delay: 300ms;
-}
-
-// FLOATING MOTION
-
-@keyframes float {
-  0%,
-  100% {
-    transform: translateY(0) rotate(-5deg);
-  }
-
-  50% {
-    transform: translateY(-16px) rotate(5deg);
-  }
-}
-
-@keyframes wobble {
-  0%,
-  100% {
-    transform: rotate(-8deg);
-  }
-
-  50% {
-    transform: rotate(8deg);
-  }
-}
-
-.lodge-circle {
-  animation: float 4s ease-in-out infinite;
-}
-
-.wok-symbol {
-  animation:
-    wok-spin 15s linear infinite,
-    float 3.5s ease-in-out infinite;
-}
-
-// PLAYFUL INTERACTIONS
-
-@keyframes arrow-bounce {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-
-  50% {
-    transform: translate(7px, -7px);
-  }
-}
-
-.archive-card:hover .visual-arrow {
-  animation: arrow-bounce 600ms ease-in-out infinite;
-}
-
-.tech-word {
-  transition: transform 400ms var(--ease-smooth);
-}
-
-.tech-card:hover .tech-word {
-  transform: scale(1.12) rotate(-5deg);
-}
-
-.rails-word {
-  transition: transform 400ms var(--ease-smooth);
-}
-
-.rails-card:hover .rails-word {
-  transform: translateX(12px);
-}
-
-.wok-card:hover .wok-symbol {
-  animation-duration: 1s;
-}
-@keyframes text-drift {
-  0%,
-  100% {
-    transform: translateX(0);
-  }
-
-  50% {
-    transform: translateX(12px);
-  }
-}
-
-.lodge-content h2 em {
-  display: inline-block;
-  animation: text-drift 4s ease-in-out infinite;
-}
 @media (prefers-reduced-motion: reduce) {
   .projects-page *,
   .projects-page *::before,
   .projects-page *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    animation: none !important;
+    transition: none !important;
     scroll-behavior: auto !important;
   }
 }

@@ -1,10 +1,4 @@
-import {
-  Directive,
-  ElementRef,
-  inject,
-  OnDestroy,
-  OnInit,
-} from '@angular/core';
+import { Directive, ElementRef, inject, OnDestroy, OnInit } from '@angular/core';
 
 @Directive({
   selector: '[appScrollReveal]',
@@ -23,7 +17,8 @@ export class ScrollReveal implements OnInit, OnDestroy {
         }
       },
       {
-        threshold: 0.15,
+        threshold: 0.25,
+        rootMargin: '0px 0px -150px 0px',
       },
     );
 
