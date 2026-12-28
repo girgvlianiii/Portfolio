@@ -2,18 +2,18 @@
   <!-- HERO -->
   <section class="contact-hero container">
     <div class="contact-topline">
-      <span>JIGGY® / GET IN TOUCH</span>
-      <span>01 — LET'S CONNECT</span>
+      <span>{{ text().contact.topline }}</span>
+      <span>{{ text().contact.toplineRight }}</span>
     </div>
 
     <div class="contact-hero-content">
       <div class="contact-heading" appScrollReveal>
-        <span class="eyebrow">HAVE SOMETHING IN MIND?</span>
+        <span class="eyebrow">{{ text().contact.heroEyebrow }}</span>
 
         <h1>
-          LET'S MAKE<br />
-          SOMETHING<br />
-          <span>HAPPEN.</span>
+          {{ text().contact.heroTitle1 }}<br />
+          {{ text().contact.heroTitle2 }}<br />
+          <span>{{ text().contact.heroTitleAccent }}</span>
           <span class="heading-star">✳</span>
         </h1>
       </div>
@@ -21,21 +21,18 @@
       <div class="contact-side" appScrollReveal>
         <div class="availability">
           <span class="availability-dot"></span>
-          <span>OPEN TO OPPORTUNITIES</span>
+          <span>{{ text().contact.availability }}</span>
         </div>
 
-        <p>
-          Looking for a frontend developer, have an interesting idea, or simply want to say hello?
-          My inbox is open.
-        </p>
+        <p>{{ text().contact.sideDescription }}</p>
 
-        <span class="side-note"> GOOD CONVERSATIONS START SOMEWHERE ↙ </span>
+        <span class="side-note">{{ text().contact.sideNote }}</span>
       </div>
     </div>
 
     <div class="contact-hero-bottom">
-      <span>TBILISI, GEORGIA</span>
-      <span>SCROLL TO CONNECT ↓</span>
+      <span>{{ text().contact.location }}</span>
+      <span>{{ text().contact.scrollNote }}</span>
     </div>
   </section>
 
@@ -43,14 +40,14 @@
   <section class="contact-main container">
     <!-- DIRECT CONTACT -->
     <div class="contact-info" appScrollReveal>
-      <span class="section-label">01 / DIRECT CONTACT</span>
+      <span class="section-label">{{ text().contact.directLabel }}</span>
 
-      <h2>THE BEST WAY<br />TO REACH ME.</h2>
+      <h2>
+        {{ text().contact.directTitle1 }}<br />
+        {{ text().contact.directTitle2 }}
+      </h2>
 
-      <p>
-        For opportunities, collaborations or just a conversation about development, feel free to
-        reach out.
-      </p>
+      <p>{{ text().contact.directDescription }}</p>
 
       <a class="email-link" href="mailto:girgvlianiii1@gmail.com">
         <span>GIRGVLIANIII1@GMAIL.COM</span>
@@ -63,17 +60,17 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          LINKEDIN <span>↗</span>
+          {{ text().contact.linkedin }} <span>↗</span>
         </a>
 
         <a href="https://github.com/girgvlianiii" target="_blank" rel="noopener noreferrer">
-          GITHUB <span>↗</span>
+          {{ text().contact.github }} <span>↗</span>
         </a>
       </div>
 
       <div class="contact-sticker">
-        <span>NO FORMALITIES.</span>
-        <strong>JUST SAY<br />HELLO!</strong>
+        <span>{{ text().contact.stickerTop }}</span>
+        <strong>{{ text().contact.stickerMain }}</strong>
         <span>✳</span>
       </div>
     </div>
@@ -81,70 +78,81 @@
     <!-- MESSAGE FORM -->
     <div class="contact-form-wrapper" appScrollReveal>
       <div class="form-heading">
-        <span class="section-label">02 / SEND A MESSAGE</span>
-        <h2>DROP ME<br />A LINE<span>.</span></h2>
+        <span class="section-label">{{ text().contact.formLabel }}</span>
+        <h2>
+          {{ text().contact.formTitle1 }}<br />
+          {{ text().contact.formTitle2 }}<span>.</span>
+        </h2>
       </div>
 
       <form class="contact-form" [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
         <!-- NAME -->
-        <label for="name">YOUR NAME</label>
+        <label for="name">{{ text().contact.nameLabel }}</label>
 
         <input
           id="name"
           type="text"
           formControlName="name"
-          placeholder="What should I call you?"
+          [placeholder]="text().contact.namePlaceholder"
           autocomplete="name"
           [class.invalid]="contactForm.get('name')?.invalid && contactForm.get('name')?.touched"
         />
 
         @if (contactForm.get('name')?.hasError('required') && contactForm.get('name')?.touched) {
-          <span class="field-error" role="alert"> Please enter your name. </span>
+          <span class="field-error" role="alert">
+            {{ text().contact.nameError }}
+          </span>
         }
 
         <!-- EMAIL -->
-        <label for="email">YOUR EMAIL</label>
+        <label for="email">{{ text().contact.emailLabel }}</label>
 
         <input
           id="email"
           type="email"
           formControlName="email"
-          placeholder="Where can I reach you?"
+          [placeholder]="text().contact.emailPlaceholder"
           autocomplete="email"
           [class.invalid]="contactForm.get('email')?.invalid && contactForm.get('email')?.touched"
         />
 
         @if (contactForm.get('email')?.hasError('required') && contactForm.get('email')?.touched) {
-          <span class="field-error" role="alert"> Please enter your email. </span>
+          <span class="field-error" role="alert">
+            {{ text().contact.emailError }}
+          </span>
         }
 
         @if (contactForm.get('email')?.hasError('email') && contactForm.get('email')?.touched) {
-          <span class="field-error" role="alert"> Please enter a valid email address. </span>
+          <span class="field-error" role="alert">
+            {{ text().contact.emailInvalidError }}
+          </span>
         }
 
         <!-- SUBJECT -->
-        <label for="subject">SUBJECT</label>
+        <label for="subject">{{ text().contact.subjectLabel }}</label>
 
         <input
           id="subject"
           type="text"
           formControlName="title"
-          placeholder="What's this about?"
+          [placeholder]="text().contact.subjectPlaceholder"
           [class.invalid]="contactForm.get('title')?.invalid && contactForm.get('title')?.touched"
         />
 
         @if (contactForm.get('title')?.hasError('required') && contactForm.get('title')?.touched) {
-          <span class="field-error" role="alert"> Please enter a subject. </span>
+          <span class="field-error" role="alert">
+            {{ text().contact.subjectError }}
+          </span>
         }
 
         <!-- MESSAGE -->
-        <label for="message">YOUR MESSAGE</label>
+        <label for="message">{{ text().contact.messageLabel }}</label>
 
         <textarea
           id="message"
           formControlName="message"
           rows="5"
-          placeholder="Tell me a little about it..."
+          [placeholder]="text().contact.messagePlaceholder"
           [class.invalid]="
             contactForm.get('message')?.invalid && contactForm.get('message')?.touched
           "
@@ -153,13 +161,15 @@
         @if (
           contactForm.get('message')?.hasError('required') && contactForm.get('message')?.touched
         ) {
-          <span class="field-error" role="alert"> Please write a message. </span>
+          <span class="field-error" role="alert">
+            {{ text().contact.messageError }}
+          </span>
         }
 
         <!-- SUBMIT -->
         <button type="submit" class="submit-button" [disabled]="isSending">
           <span>
-            {{ isSending ? 'SENDING...' : 'SEND MESSAGE' }}
+            {{ isSending ? text().contact.sending : text().contact.submit }}
           </span>
 
           <span class="submit-arrow">
@@ -170,30 +180,30 @@
         <!-- SUCCESS / ERROR -->
         @if (successMessage) {
           <p class="form-feedback success-message" role="status">
-            {{ successMessage }}
+            {{ text().contact.successMessage }}
           </p>
         }
 
         @if (errorMessage) {
           <p class="form-feedback error-message" role="alert">
-            {{ errorMessage }}
+            {{ text().contact.errorMessage }}
           </p>
         }
 
-        <p class="form-note">HAVE A GREAT IDEA? I'M ALL EARS.</p>
+        <p class="form-note">{{ text().contact.formNote }}</p>
       </form>
     </div>
   </section>
 
   <!-- BOTTOM CTA -->
   <section class="contact-bottom container" appScrollReveal>
-    <span>THAT'S ALL FOR NOW.</span>
+    <span>{{ text().contact.bottomEyebrow }}</span>
 
     <h2>
-      SEE YOU<br />
-      <span>AROUND.</span>
+      {{ text().contact.bottomTitle1 }}<br />
+      <span>{{ text().contact.bottomTitle2 }}</span>
     </h2>
 
-    <a routerLink="/projects">EXPLORE MY WORK ↗</a>
+    <a routerLink="/projects">{{ text().contact.bottomButton }} ↗</a>
   </section>
 </main>

@@ -533,3 +533,289 @@
 .error-message {
   color: #e04444;
 }
+
+// GEORGIAN TYPOGRAPHY
+
+:host-context(html[lang='ka']) {
+  .contact-topline,
+  .contact-hero-bottom,
+  .section-label,
+  .eyebrow {
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+
+  // HERO
+
+  .contact-heading {
+    .eyebrow {
+      font-size: 0.8rem;
+    }
+
+    h1 {
+      font-size: clamp(3.8rem, 8.5vw, 7.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.055em;
+    }
+  }
+
+  .contact-side {
+    .availability {
+      font-size: 0.7rem;
+      letter-spacing: 0;
+      line-height: 1.4;
+    }
+
+    p {
+      line-height: 1.65;
+    }
+
+    .side-note {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+  }
+
+  // DIRECT CONTACT
+
+  .contact-info {
+    h2 {
+      font-size: clamp(2rem, 3.5vw, 3.1rem);
+      line-height: 1.15;
+      letter-spacing: -0.045em;
+    }
+
+    > p {
+      line-height: 1.65;
+    }
+  }
+
+  .section-label {
+    font-size: 0.72rem;
+  }
+
+  .contact-sticker {
+    span:first-child {
+      font-size: 0.58rem;
+      letter-spacing: 0;
+      line-height: 1.4;
+    }
+
+    strong {
+      font-size: 1.4rem;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+  }
+
+  // FORM
+
+  .form-heading {
+    h2 {
+      font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.05em;
+    }
+  }
+
+  .contact-form {
+    label {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    input,
+    textarea {
+      line-height: 1.6;
+    }
+
+    .field-error {
+      line-height: 1.5;
+    }
+  }
+
+  .submit-button {
+    font-size: 0.8rem;
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+
+  .form-note {
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+
+  .form-feedback {
+    line-height: 1.6;
+  }
+
+  // BOTTOM CTA
+
+  .contact-bottom {
+    > span {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      line-height: 1.15;
+      letter-spacing: -0.055em;
+    }
+
+    > a {
+      font-size: 0.75rem;
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+  }
+}
+
+// GEORGIAN RESPONSIVE TYPOGRAPHY
+
+@media (max-width: 900px) {
+  :host-context(html[lang='ka']) {
+    .contact-heading h1 {
+      font-size: clamp(3.8rem, 10vw, 6.5rem);
+    }
+
+    .contact-info h2 {
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+    }
+
+    .form-heading h2 {
+      font-size: clamp(2.5rem, 7vw, 4rem);
+    }
+
+    .contact-bottom h2 {
+      font-size: clamp(3.5rem, 9vw, 6.5rem);
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  :host-context(html[lang='ka']) {
+    .contact-topline,
+    .contact-hero-bottom {
+      font-size: 0.58rem;
+      line-height: 1.5;
+    }
+
+    .contact-heading h1 {
+      font-size: clamp(3rem, 13vw, 5rem);
+      line-height: 1.2;
+    }
+
+    .contact-side {
+      .availability {
+        font-size: 0.62rem;
+      }
+
+      p {
+        font-size: 0.9rem;
+      }
+
+      .side-note {
+        font-size: 0.62rem;
+      }
+    }
+
+    .contact-info {
+      h2 {
+        font-size: clamp(2rem, 9vw, 3rem);
+        line-height: 1.2;
+      }
+
+      > p {
+        font-size: 0.9rem;
+      }
+    }
+
+    .section-label {
+      font-size: 0.65rem;
+      line-height: 1.6;
+    }
+
+    .email-link {
+      font-size: 0.75rem;
+    }
+
+    .contact-sticker {
+      width: 145px;
+      height: 145px;
+
+      strong {
+        font-size: 1.2rem;
+      }
+    }
+
+    .form-heading h2 {
+      font-size: clamp(2.3rem, 10vw, 3.5rem);
+      line-height: 1.2;
+    }
+
+    .contact-form {
+      label {
+        font-size: 0.68rem;
+      }
+
+      input,
+      textarea {
+        font-size: 0.9rem;
+      }
+
+      .field-error {
+        font-size: 0.72rem;
+      }
+    }
+
+    .submit-button {
+      font-size: 0.72rem;
+    }
+
+    .form-note {
+      font-size: 0.6rem;
+    }
+
+    .contact-bottom {
+      > span {
+        font-size: 0.65rem;
+      }
+
+      h2 {
+        font-size: clamp(2.8rem, 12vw, 5rem);
+        line-height: 1.2;
+      }
+
+      > a {
+        font-size: 0.7rem;
+      }
+    }
+  }
+}
+
+// SMALL PHONES
+
+@media (max-width: 380px) {
+  :host-context(html[lang='ka']) {
+    .contact-heading h1 {
+      font-size: 2.8rem;
+    }
+
+    .contact-info h2 {
+      font-size: 1.9rem;
+    }
+
+    .form-heading h2 {
+      font-size: 2.2rem;
+    }
+
+    .contact-bottom h2 {
+      font-size: 2.7rem;
+    }
+
+    .availability {
+      font-size: 0.58rem !important;
+    }
+  }
+}

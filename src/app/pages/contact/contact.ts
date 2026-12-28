@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { ScrollReveal } from '../../shared/directives/scroll-reveal';
 import { EmailService } from '../../shared/services/email-service';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { LanguageService } from '../../core/i18n/language-service';
 
 @Component({
   selector: 'app-contact',
@@ -13,6 +14,9 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 export class Contact {
   private fb = inject(FormBuilder);
   private emailService = inject(EmailService);
+  private languageService = inject(LanguageService);
+
+  text = this.languageService.text;
 
   isSending = false;
   successMessage = '';
@@ -45,11 +49,11 @@ export class Contact {
         },
       );
 
-      this.successMessage = 'MESSAGE SENT! THANK YOU FOR REACHING OUT.';
+      this.successMessage = 'success';
       this.contactForm.reset();
     } catch (error) {
       console.error('Email sending failed:', error);
-      this.errorMessage = 'SOMETHING WENT WRONG. PLEASE TRY AGAIN.';
+      this.errorMessage = 'error';
     } finally {
       this.isSending = false;
     }
