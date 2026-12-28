@@ -77,6 +77,41 @@ export const translations = {
         'Always interested in interesting projects, new opportunities and good ideas.',
       contactButton: 'GET IN TOUCH',
     },
+    projects: {
+      introLabel: 'PORTFOLIO / 2026',
+      introCount: '04 SELECTED PROJECTS',
+      title: 'SELECTED',
+      titleAccent: 'WORK',
+      description: "A collection of things I've designed, built, broken, and made better.",
+      scroll: 'SCROLL TO EXPLORE ↓',
+
+      featuredLabel: '01 / FEATURED PROJECT',
+      featuredCategory: 'HOTEL BOOKING PLATFORM',
+      lodgeEyebrow: 'YOUR NEXT STAY',
+      lodgeTitle: 'Find a place',
+      lodgeAccent: 'to belong.',
+      lodgeBottom: 'A HOTEL BOOKING EXPERIENCE',
+      lodgeDescription:
+        'A hotel booking experience built with Angular, featuring authentication, reservations, saved stays and more.',
+
+      archiveLabel: '02 / THE ARCHIVE',
+      archiveDescription: "MORE THINGS I'VE BUILT",
+
+      techCaption: 'TECHNOLOGY, MADE SIMPLE.',
+      techDescription: 'An electronics store built with Angular.',
+
+      railsCaption: 'YOUR JOURNEY STARTS HERE.',
+      railsDescription: 'A train booking platform built with Angular.',
+
+      wokCaption: 'SOMETHING IS COOKING.',
+      comingSoon: 'COMING SOON',
+      wokDescription: 'A new restaurant website. Currently in the works.',
+
+      ctaEyebrow: 'HAVE AN IDEA?',
+      ctaTitle: "LET'S MAKE",
+      ctaAccent: 'SOMETHING GOOD.',
+      ctaButton: 'GET IN TOUCH ↗',
+    },
   },
 
   ka: {
@@ -158,6 +193,41 @@ export const translations = {
       contactDescription:
         'ყოველთვის მზად ვარ საინტერესო პროექტებისთვის, ახალი შესაძლებლობებისა და კარგი იდეებისთვის.',
       contactButton: 'დამიკავშირდი',
+    },
+    projects: {
+      introLabel: 'პორტფოლიო / 2026',
+      introCount: '04 რჩეული პროექტი',
+      title: 'რჩეული',
+      titleAccent: 'ნამუშევრები',
+      description: 'პროექტები, რომლებიც დავგეგმე, შევქმენი, გავაუმჯობესე და განვავითარე.',
+      scroll: 'ჩამოყევი ქვემოთ ↓',
+
+      featuredLabel: '01 / გამორჩეული პროექტი',
+      featuredCategory: 'სასტუმროს დაჯავშნის პლატფორმა',
+      lodgeEyebrow: 'შენი შემდეგი დასვენება',
+      lodgeTitle: 'იპოვე ადგილი',
+      lodgeAccent: 'შენთვის.',
+      lodgeBottom: 'სასტუმროს დაჯავშნის გამოცდილება',
+      lodgeDescription:
+        'Angular-ით შექმნილი სასტუმროს დაჯავშნის პლატფორმა ავტორიზაციით, ჯავშნებით, შენახული სასტუმროებითა და სხვა ფუნქციებით.',
+
+      archiveLabel: '02 / არქივი',
+      archiveDescription: 'სხვა შექმნილი პროექტები',
+
+      techCaption: 'ტექნოლოგია მარტივად.',
+      techDescription: 'ელექტრონიკის მაღაზია, შექმნილი Angular-ით.',
+
+      railsCaption: 'შენი მოგზაურობა აქ იწყება.',
+      railsDescription: 'მატარებლის ბილეთების დაჯავშნის პლატფორმა, შექმნილი Angular-ით.',
+
+      wokCaption: 'რაღაც გემრიელი მზადდება.',
+      comingSoon: 'მალე',
+      wokDescription: 'ახალი რესტორნის ვებსაიტი. ამჟამად მუშავდება.',
+
+      ctaEyebrow: 'გაქვს იდეა?',
+      ctaTitle: 'შევქმნათ',
+      ctaAccent: 'რაღაც კარგი.',
+      ctaButton: 'დამიკავშირდი ↗',
     },
   },
 } as const;

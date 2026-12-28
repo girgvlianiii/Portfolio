@@ -1,4 +1,3 @@
-
 :host {
   display: block;
 }
@@ -518,6 +517,194 @@
 
   .cta-inner h2 {
     font-size: clamp(3.5rem, 13vw, 5rem);
+  }
+}
+
+// GEORGIAN TYPOGRAPHY
+
+:host-context(html[lang='ka']) {
+  .intro-top,
+  .intro-bottom span,
+  .section-label,
+  .featured-top,
+  .featured-bottom,
+  .visual-caption,
+  .coming-soon,
+  .cta-inner > span {
+    letter-spacing: 0;
+    line-height: 1.6;
+  }
+
+  .projects-intro h1 {
+    font-size: clamp(4rem, 11vw, 9rem);
+    line-height: 1.2;
+    letter-spacing: -0.045em;
+  }
+
+  .intro-bottom p {
+    line-height: 1.9;
+  }
+
+  .lodge-content > span:first-child {
+    letter-spacing: 0;
+    line-height: 1.6;
+  }
+
+  .lodge-content h2 {
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    line-height: 1.2;
+    letter-spacing: -0.045em;
+  }
+
+  .lodge-content h2 em {
+    letter-spacing: -0.035em;
+  }
+
+  .featured-info p,
+  .archive-info p {
+    line-height: 1.9;
+  }
+
+  .visual-caption {
+    max-width: calc(100% - 3rem);
+    overflow-wrap: anywhere;
+  }
+
+  .cta-inner h2 {
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.045em;
+  }
+
+  .cta-inner h2 em {
+    letter-spacing: -0.035em;
+  }
+
+  .cta-inner a {
+    letter-spacing: 0;
+  }
+}
+
+// GEORGIAN RESPONSIVE TYPOGRAPHY
+
+@media (max-width: 800px) {
+  :host-context(html[lang='ka']) {
+    .projects-intro h1 {
+      font-size: clamp(3.5rem, 11vw, 6.5rem);
+    }
+
+    .lodge-content h2 {
+      font-size: clamp(3.5rem, 10vw, 5.5rem);
+    }
+
+    .cta-inner h2 {
+      font-size: clamp(2.8rem, 8vw, 5rem);
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  :host-context(html[lang='ka']) {
+    .intro-top,
+    .intro-bottom,
+    .section-label {
+      gap: 0.75rem;
+    }
+
+    .intro-top,
+    .section-label {
+      font-size: 0.65rem;
+    }
+
+    .projects-intro h1 {
+      font-size: clamp(2.8rem, 12vw, 4.5rem);
+      line-height: 1.25;
+      letter-spacing: -0.04em;
+    }
+
+    .intro-bottom p {
+      max-width: 230px;
+    }
+
+    .featured-visual {
+      min-height: 360px;
+    }
+
+    .featured-top,
+    .featured-bottom {
+      gap: 0.75rem;
+      font-size: 0.65rem;
+    }
+
+    .featured-top span:last-child,
+    .featured-bottom {
+      text-align: right;
+    }
+
+    .lodge-content h2 {
+      font-size: clamp(2.8rem, 12vw, 4.5rem);
+      line-height: 1.25;
+    }
+
+    .lodge-circle {
+      right: -2.5rem;
+    }
+
+    .featured-info {
+      align-items: flex-start;
+    }
+
+    .archive-info {
+      gap: 1rem;
+    }
+
+    .archive-info > span {
+      white-space: normal;
+      letter-spacing: 0;
+    }
+
+    .cta-inner h2 {
+      font-size: clamp(2.5rem, 10vw, 4rem);
+      line-height: 1.25;
+    }
+  }
+}
+
+@media (max-width: 380px) {
+  :host-context(html[lang='ka']) {
+    .intro-top {
+      flex-wrap: wrap;
+    }
+
+    .projects-intro h1 {
+      font-size: 2.6rem;
+    }
+
+    .section-label {
+      align-items: flex-start;
+    }
+
+    .section-label span:last-child {
+      max-width: 55%;
+      text-align: right;
+    }
+
+    .featured-visual {
+      padding: 1rem;
+    }
+
+    .lodge-content h2 {
+      font-size: 2.6rem;
+    }
+
+    .featured-bottom {
+      max-width: 75%;
+      align-self: flex-end;
+    }
+
+    .cta-inner h2 {
+      font-size: 2.35rem;
+    }
   }
 }
 

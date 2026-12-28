@@ -1,36 +1,30 @@
-
 <section class="projects-page">
-
   <!-- INTRO -->
   <section class="projects-intro container">
     <div class="intro-top" appScrollReveal data-reveal="left">
-      <span>PORTFOLIO / 2026</span>
-      <span>04 SELECTED PROJECTS</span>
+      <span>{{ text().projects.introLabel }}</span>
+      <span>{{ text().projects.introCount }}</span>
     </div>
 
     <h1 appScrollReveal>
-      SELECTED
-      <span>WORK<span class="period">.</span></span>
+      {{ text().projects.title }}
+      <span> {{ text().projects.titleAccent }}<span class="period">.</span> </span>
     </h1>
 
     <div class="intro-bottom" appScrollReveal data-reveal="right">
-      <p>A collection of things I've designed, built, broken, and made better.</p>
-      <span>SCROLL TO EXPLORE ↓</span>
+      <p>{{ text().projects.description }}</p>
+      <span>{{ text().projects.scroll }}</span>
     </div>
   </section>
 
   <!-- FEATURED PROJECT -->
   <section class="featured container">
     <div class="section-label" appScrollReveal data-reveal="left">
-      <span>01 / FEATURED PROJECT</span>
-      <span>HOTEL BOOKING PLATFORM</span>
+      <span>{{ text().projects.featuredLabel }}</span>
+      <span>{{ text().projects.featuredCategory }}</span>
     </div>
 
-    <a routerLink="/projects/ji-lodge"
-       class="featured-card"
-       appScrollReveal
-       data-reveal="scale">
-
+    <a routerLink="/projects/ji-lodge" class="featured-card" appScrollReveal data-reveal="scale">
       <div class="featured-visual">
         <div class="featured-top">
           <span>jiLodge®</span>
@@ -38,18 +32,25 @@
         </div>
 
         <div class="lodge-content">
-          <span>YOUR NEXT STAY</span>
-          <h2>Find a place<br />to <em>belong.</em></h2>
+          <span>{{ text().projects.lodgeEyebrow }}</span>
+
+          <h2>
+            {{ text().projects.lodgeTitle }}<br />
+            <em>{{ text().projects.lodgeAccent }}</em>
+          </h2>
+
           <span class="lodge-circle">↗</span>
         </div>
 
-        <span class="featured-bottom">A HOTEL BOOKING EXPERIENCE</span>
+        <span class="featured-bottom">
+          {{ text().projects.lodgeBottom }}
+        </span>
       </div>
 
       <div class="featured-info">
         <div>
           <h3>jiLodge</h3>
-          <p>A hotel booking experience built with Angular, featuring authentication, reservations, saved stays and more.</p>
+          <p>{{ text().projects.lodgeDescription }}</p>
         </div>
 
         <div class="featured-meta">
@@ -66,89 +67,114 @@
   <!-- PROJECT ARCHIVE -->
   <section class="archive container">
     <div class="section-label" appScrollReveal data-reveal="left">
-      <span>02 / THE ARCHIVE</span>
-      <span>MORE THINGS I'VE BUILT</span>
+      <span>{{ text().projects.archiveLabel }}</span>
+      <span>{{ text().projects.archiveDescription }}</span>
     </div>
 
     <div class="archive-grid">
-
       <!-- JITECH -->
-      <a routerLink="/projects/ji-tech"
-         class="archive-card tech-card"
-         appScrollReveal
-         data-reveal="scale">
-
+      <a
+        routerLink="/projects/ji-tech"
+        class="archive-card tech-card"
+        appScrollReveal
+        data-reveal="scale"
+      >
         <div class="archive-visual tech-visual">
           <span class="project-number">02</span>
+
           <span class="tech-word">jiTECH<span>®</span></span>
-          <span class="visual-caption">TECHNOLOGY, MADE SIMPLE.</span>
+
+          <span class="visual-caption">
+            {{ text().projects.techCaption }}
+          </span>
+
           <span class="visual-arrow">↗</span>
         </div>
 
         <div class="archive-info">
           <div>
             <h3>jiTech</h3>
-            <p>An electronics store built with Angular.</p>
+            <p>{{ text().projects.techDescription }}</p>
           </div>
+
           <span>ANGULAR / TYPESCRIPT</span>
         </div>
       </a>
 
       <!-- JIRAILS -->
-      <a routerLink="/projects/ji-rails"
-         class="archive-card rails-card"
-         appScrollReveal
-         data-reveal="scale">
-
+      <a
+        routerLink="/projects/ji-rails"
+        class="archive-card rails-card"
+        appScrollReveal
+        data-reveal="scale"
+      >
         <div class="archive-visual rails-visual">
           <span class="project-number">03</span>
+
           <span class="rails-word">jiRAILS<span>®</span></span>
+
           <div class="rail-line"></div>
-          <span class="visual-caption">YOUR JOURNEY STARTS HERE.</span>
+
+          <span class="visual-caption">
+            {{ text().projects.railsCaption }}
+          </span>
+
           <span class="visual-arrow">↗</span>
         </div>
 
         <div class="archive-info">
           <div>
             <h3>jiRails</h3>
-            <p>A train booking platform built with Angular.</p>
+            <p>{{ text().projects.railsDescription }}</p>
           </div>
+
           <span>ANGULAR / TYPESCRIPT</span>
         </div>
       </a>
 
       <!-- JIWOK -->
-      <article class="archive-card wok-card"
-               appScrollReveal
-               data-reveal="scale">
-
+      <article class="archive-card wok-card" appScrollReveal data-reveal="scale">
         <div class="archive-visual wok-visual">
           <span class="project-number">04</span>
+
           <span class="wok-word">jiWOK<span>®</span></span>
+
           <span class="wok-symbol">✳</span>
-          <span class="visual-caption">SOMETHING IS COOKING.</span>
-          <span class="coming-soon">COMING SOON</span>
+
+          <span class="visual-caption">
+            {{ text().projects.wokCaption }}
+          </span>
+
+          <span class="coming-soon">
+            {{ text().projects.comingSoon }}
+          </span>
         </div>
 
         <div class="archive-info">
           <div>
             <h3>jiWok</h3>
-            <p>A new restaurant website. Currently in the works.</p>
+            <p>{{ text().projects.wokDescription }}</p>
           </div>
+
           <span>ANGULAR / SCSS</span>
         </div>
       </article>
-
     </div>
   </section>
 
   <!-- CONTACT CTA -->
   <section class="projects-cta container">
     <div class="cta-inner" appScrollReveal data-reveal="scale">
-      <span>HAVE AN IDEA?</span>
-      <h2>LET'S MAKE<br />SOMETHING <em>GOOD.</em></h2>
-      <a routerLink="/contact">GET IN TOUCH ↗</a>
+      <span>{{ text().projects.ctaEyebrow }}</span>
+
+      <h2>
+        {{ text().projects.ctaTitle }}<br />
+        <em>{{ text().projects.ctaAccent }}</em>
+      </h2>
+
+      <a routerLink="/contact">
+        {{ text().projects.ctaButton }}
+      </a>
     </div>
   </section>
-
 </section>
