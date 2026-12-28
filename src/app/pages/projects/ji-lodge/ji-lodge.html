@@ -1,18 +1,17 @@
-
 <main class="case-study">
   <!-- HERO -->
   <section class="case-hero container">
     <div class="case-topline" appScrollReveal data-reveal="left">
-      <span>PROJECT 01 / 04</span>
-      <span>HOSPITALITY · 2026</span>
+      <span>{{ text().jiLodge.projectNumber }}</span>
+      <span>{{ text().jiLodge.category }}</span>
     </div>
 
     <div class="case-heading">
-      <span class="eyebrow" appScrollReveal>A HOTEL BOOKING EXPERIENCE</span>
+      <span class="eyebrow" appScrollReveal>{{ text().jiLodge.eyebrow }}</span>
       <h1 appScrollReveal>jiLodge<span>®</span></h1>
       <p class="hero-subtitle" appScrollReveal data-reveal="right">
-        Find a place<br />
-        to <em>belong.</em>
+        {{ text().jiLodge.heroSubtitle }}<br />
+        <em>{{ text().jiLodge.heroSubtitleAccent }}</em>
       </p>
     </div>
 
@@ -20,18 +19,21 @@
       <div class="preview-window" appScrollReveal data-reveal="scale">
         <div class="preview-bar">
           <span>jiLodge®</span>
-          <span>DISCOVER YOUR NEXT STAY</span>
+          <span>{{ text().jiLodge.previewBar }}</span>
           <span>↗</span>
         </div>
 
         <div class="preview-content">
-          <span>YOUR NEXT CHAPTER STARTS HERE</span>
-          <h2>Somewhere<br />worth <em>staying.</em></h2>
+          <span>{{ text().jiLodge.previewEyebrow }}</span>
+          <h2>
+            {{ text().jiLodge.previewTitle }}<br />
+            <em>{{ text().jiLodge.previewTitleAccent }}</em>
+          </h2>
           <div class="preview-decoration">j.</div>
         </div>
 
         <div class="preview-footer">
-          <span>EXPLORE · BOOK · EXPERIENCE</span>
+          <span>{{ text().jiLodge.previewFooter }}</span>
           <span>TBILISI, GEORGIA</span>
         </div>
       </div>
@@ -39,28 +41,31 @@
 
     <div class="hero-details">
       <p appScrollReveal data-reveal="left">
-        A hotel booking platform built with Angular, focused on making discovering, saving, and
-        booking stays feel simple.
+        {{ text().jiLodge.heroDescription }}
       </p>
 
       <div class="hero-actions" appScrollReveal data-reveal="right">
-        <a href="#overview" class="action-primary">EXPLORE THE PROJECT ↓</a>
-        <a routerLink="/projects" class="action-secondary">← ALL PROJECTS</a>
+        <a href="#overview" class="action-primary">
+          {{ text().jiLodge.exploreProject }}
+        </a>
+        <a routerLink="/projects" class="action-secondary">
+          {{ text().jiLodge.allProjects }}
+        </a>
       </div>
     </div>
 
     <div class="project-meta" appScrollReveal>
       <div>
-        <span>ROLE</span>
-        <strong>Frontend Developer</strong>
+        <span>{{ text().jiLodge.role }}</span>
+        <strong>{{ text().jiLodge.roleValue }}</strong>
       </div>
       <div>
-        <span>BUILT WITH</span>
+        <span>{{ text().jiLodge.builtWith }}</span>
         <strong>Angular · TypeScript · SCSS</strong>
       </div>
       <div>
-        <span>TYPE</span>
-        <strong>Hotel Booking Platform</strong>
+        <span>{{ text().jiLodge.type }}</span>
+        <strong>{{ text().jiLodge.typeValue }}</strong>
       </div>
     </div>
   </section>
@@ -68,24 +73,19 @@
   <!-- OVERVIEW -->
   <section class="overview container" id="overview">
     <div class="section-index" appScrollReveal>
-      <span>01 / THE IDEA</span>
-      <span>OVERVIEW</span>
+      <span>{{ text().jiLodge.ideaIndex }}</span>
+      <span>{{ text().jiLodge.overview }}</span>
     </div>
 
     <div class="overview-content">
       <h2 appScrollReveal data-reveal="left">
-        More than<br />just a <em>place to stay.</em>
+        {{ text().jiLodge.overviewTitle }}<br />
+        <em>{{ text().jiLodge.overviewTitleAccent }}</em>
       </h2>
 
       <div class="overview-description" appScrollReveal data-reveal="right">
-        <p>
-          jiLodge is a hotel booking application where users can explore hotels, discover available
-          rooms, manage reservations, and keep track of their favourite stays.
-        </p>
-        <p>
-          The goal was to build a complete frontend experience with authentication, protected
-          routes, API integration, and practical account management features.
-        </p>
+        <p>{{ text().jiLodge.overviewParagraph1 }}</p>
+        <p>{{ text().jiLodge.overviewParagraph2 }}</p>
       </div>
     </div>
   </section>
@@ -93,40 +93,37 @@
   <!-- FEATURES -->
   <section class="features container">
     <div class="section-index" appScrollReveal>
-      <span>02 / WHAT IT DOES</span>
-      <span>KEY FEATURES</span>
+      <span>{{ text().jiLodge.featuresIndex }}</span>
+      <span>{{ text().jiLodge.keyFeatures }}</span>
     </div>
 
     <div class="features-grid" appScrollReveal data-reveal="scale">
       <article class="feature-card feature-auth">
         <span class="feature-number">01</span>
         <span class="feature-symbol">↗</span>
-        <h3>Authentication</h3>
-        <p>
-          Registration, email verification, login, password recovery, and protected user
-          experiences.
-        </p>
+        <h3>{{ text().jiLodge.authentication }}</h3>
+        <p>{{ text().jiLodge.authenticationDescription }}</p>
       </article>
 
       <article class="feature-card feature-booking">
         <span class="feature-number">02</span>
         <span class="feature-symbol">✳</span>
-        <h3>Reservations</h3>
-        <p>Book rooms, manage reservations, and view upcoming, completed, and cancelled stays.</p>
+        <h3>{{ text().jiLodge.reservations }}</h3>
+        <p>{{ text().jiLodge.reservationsDescription }}</p>
       </article>
 
       <article class="feature-card feature-saves">
         <span class="feature-number">03</span>
         <span class="feature-symbol">♡</span>
-        <h3>Saved stays</h3>
-        <p>Save favourite hotels and individual rooms for easier access later.</p>
+        <h3>{{ text().jiLodge.savedStays }}</h3>
+        <p>{{ text().jiLodge.savedStaysDescription }}</p>
       </article>
 
       <article class="feature-card feature-profile">
         <span class="feature-number">04</span>
         <span class="feature-symbol">◎</span>
-        <h3>Profile management</h3>
-        <p>Update account information, manage personal details, and handle account actions.</p>
+        <h3>{{ text().jiLodge.profileManagement }}</h3>
+        <p>{{ text().jiLodge.profileDescription }}</p>
       </article>
     </div>
   </section>
@@ -134,24 +131,19 @@
   <!-- DEVELOPMENT -->
   <section class="development container">
     <div class="section-index" appScrollReveal>
-      <span>03 / UNDER THE HOOD</span>
-      <span>TECHNICAL DETAILS</span>
+      <span>{{ text().jiLodge.developmentIndex }}</span>
+      <span>{{ text().jiLodge.technicalDetails }}</span>
     </div>
 
     <div class="development-content">
       <h2 appScrollReveal data-reveal="left">
-        Built to work.<br /><em>Built to learn.</em>
+        {{ text().jiLodge.developmentTitle }}<br />
+        <em>{{ text().jiLodge.developmentTitleAccent }}</em>
       </h2>
 
       <div class="development-copy" appScrollReveal data-reveal="right">
-        <p>
-          jiLodge gave me the opportunity to work with Angular beyond basic components and static
-          interfaces.
-        </p>
-        <p>
-          I worked with API communication, authentication flows, route protection, reactive state,
-          and forms to create a connected application.
-        </p>
+        <p>{{ text().jiLodge.developmentParagraph1 }}</p>
+        <p>{{ text().jiLodge.developmentParagraph2 }}</p>
       </div>
     </div>
 
@@ -170,53 +162,55 @@
   <!-- GALLERY -->
   <section class="gallery container">
     <div class="section-index" appScrollReveal>
-      <span>04 / THE INTERFACE</span>
-      <span>SCREENSHOTS</span>
+      <span>{{ text().jiLodge.galleryIndex }}</span>
+      <span>{{ text().jiLodge.screenshots }}</span>
     </div>
 
     <div class="gallery-intro">
-      <h2 appScrollReveal data-reveal="left">A closer look<span>.</span></h2>
-      <p appScrollReveal data-reveal="right">A few glimpses into the jiLodge experience.</p>
+      <h2 appScrollReveal data-reveal="left">{{ text().jiLodge.galleryTitle }}<span>.</span></h2>
+      <p appScrollReveal data-reveal="right">
+        {{ text().jiLodge.galleryDescription }}
+      </p>
     </div>
 
     <div class="gallery-grid">
       <div class="gallery-item gallery-item-large" appScrollReveal data-reveal="scale">
         <div class="gallery-label">
           <span>01</span>
-          <p>HOME PAGE</p>
+          <p>{{ text().jiLodge.homePage }}</p>
         </div>
         <div class="gallery-image">
-          <img src="/images/jiLodge-homePage.png" alt="jiLodge homepage" />
+          <img src="/images/jiLodge-homePage.png" [alt]="text().jiLodge.homePageAlt" />
         </div>
       </div>
 
       <div class="gallery-item" appScrollReveal data-reveal="left">
         <div class="gallery-label">
           <span>02</span>
-          <p>HOTEL DETAILS</p>
+          <p>{{ text().jiLodge.hotelDetails }}</p>
         </div>
         <div class="gallery-image">
-          <img src="/images/jiLodge-hotelDetails.png" alt="jiLodge hotel details page" />
+          <img src="/images/jiLodge-hotelDetails.png" [alt]="text().jiLodge.hotelDetailsAlt" />
         </div>
       </div>
 
       <div class="gallery-item" appScrollReveal data-reveal="right">
         <div class="gallery-label">
           <span>03</span>
-          <p>ROOM DETAILS</p>
+          <p>{{ text().jiLodge.roomDetails }}</p>
         </div>
         <div class="gallery-image">
-          <img src="/images/jiLodge-roomDetails.png" alt="jiLodge room details page" />
+          <img src="/images/jiLodge-roomDetails.png" [alt]="text().jiLodge.roomDetailsAlt" />
         </div>
       </div>
 
       <div class="gallery-item gallery-item-large" appScrollReveal data-reveal="scale">
         <div class="gallery-label">
           <span>04</span>
-          <p>RESERVATIONS / PROFILE</p>
+          <p>{{ text().jiLodge.reservationsProfile }}</p>
         </div>
         <div class="gallery-image">
-          <img src="/images/jiLodge-reservations.png" alt="jiLodge reservations page" />
+          <img src="/images/jiLodge-reservations.png" [alt]="text().jiLodge.reservationsAlt" />
         </div>
       </div>
     </div>
@@ -224,11 +218,11 @@
 
   <!-- NEXT PROJECT -->
   <section class="next-project container">
-    <span appScrollReveal>NEXT UP / PROJECT 02</span>
+    <span appScrollReveal>{{ text().jiLodge.nextUp }}</span>
 
     <a routerLink="/projects/ji-tech" appScrollReveal data-reveal="left">
       <div>
-        <span>THE NEXT PROJECT</span>
+        <span>{{ text().jiLodge.nextProject }}</span>
         <h2>jiTech<span>®</span></h2>
       </div>
       <span class="next-arrow">↗</span>

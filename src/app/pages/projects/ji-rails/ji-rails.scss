@@ -1119,3 +1119,171 @@
     transition: none;
   }
 }
+
+:host-context(html[lang='ka']) {
+  .jirails {
+    .section-marker,
+    .case-topline,
+    .eyebrow,
+    .visual-top,
+    .visual-bottom,
+    .route-label,
+    .ticket-heading span,
+    .ticket-route span,
+    .ticket-route small,
+    .ticket-footer span,
+    .ticket-stub > span,
+    .ticket-stub small,
+    .hero-details span,
+    .overview-note,
+    .feature-number,
+    .art-label,
+    .schedule-label,
+    .search-button,
+    .schedule-status,
+    .booking-art small,
+    .tech-item small,
+    .tech-item > span,
+    .image-index,
+    .next-project-link > div > span {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    .hero-heading {
+      h1 {
+        font-size: clamp(3.5rem, 10vw, 9rem);
+        line-height: 1;
+        letter-spacing: -0.055em;
+      }
+
+      p {
+        line-height: 1.7;
+      }
+    }
+
+    .visual-top,
+    .visual-bottom {
+      font-size: 0.65rem;
+    }
+
+    .route-label {
+      font-size: 0.65rem;
+    }
+
+    .ticket-heading span,
+    .ticket-footer span,
+    .ticket-route span,
+    .ticket-route small,
+    .ticket-stub > span,
+    .ticket-stub small {
+      font-size: 0.6rem;
+    }
+
+    .ticket-footer strong {
+      font-size: 0.8rem;
+    }
+
+    .ticket-stub > strong {
+      letter-spacing: 0.1em;
+    }
+
+    .hero-details p {
+      line-height: 1.5;
+    }
+
+    .overview-content {
+      h2 {
+        font-size: clamp(2.8rem, 6.5vw, 6rem);
+        line-height: 1.12;
+        letter-spacing: -0.055em;
+      }
+    }
+
+    .overview-copy p,
+    .development-copy p,
+    .features-heading p,
+    .gallery-heading p {
+      line-height: 1.7;
+    }
+
+    .features-heading,
+    .gallery-heading {
+      h2 {
+        font-size: clamp(2.7rem, 6vw, 5.5rem);
+        line-height: 1.12;
+        letter-spacing: -0.055em;
+      }
+    }
+
+    .feature-info {
+      h3 {
+        letter-spacing: -0.02em;
+      }
+
+      p {
+        line-height: 1.65;
+      }
+    }
+
+    .development-heading h2 {
+      font-size: clamp(3rem, 7vw, 6.5rem);
+      line-height: 1.05;
+      letter-spacing: -0.06em;
+    }
+
+    .tech-item strong {
+      letter-spacing: -0.025em;
+    }
+
+    .gallery-item figcaption {
+      line-height: 1.6;
+    }
+
+    .next-project-link h2 {
+      letter-spacing: -0.06em;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  :host-context(html[lang='ka']) {
+    .jirails {
+      .hero-heading h1 {
+        font-size: clamp(2.8rem, 13vw, 5rem);
+      }
+
+      .overview-content h2,
+      .features-heading h2,
+      .gallery-heading h2 {
+        font-size: clamp(2.5rem, 11vw, 4.5rem);
+      }
+
+      .development-heading h2 {
+        font-size: clamp(2.8rem, 12vw, 4.5rem);
+      }
+
+      .visual-top,
+      .visual-bottom {
+        font-size: 0.48rem;
+      }
+
+      .ticket-heading span,
+      .ticket-footer span,
+      .ticket-route span,
+      .ticket-route small,
+      .ticket-stub > span,
+      .ticket-stub small {
+        font-size: 0.42rem;
+      }
+
+      .ticket-footer strong {
+        font-size: 0.6rem;
+      }
+
+      .schedule-status {
+        font-size: 0.45rem;
+      }
+    }
+  }
+}

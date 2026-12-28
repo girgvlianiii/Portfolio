@@ -2,94 +2,96 @@
   <!-- HERO -->
   <section class="case-hero container">
     <div class="case-topline" appScrollReveal data-reveal="left">
-      <span>PROJECT 03 / 04</span>
-      <span>TRANSPORTATION · 2026</span>
+      <span>{{ text().jiRails.topline }}</span>
+      <span>{{ text().jiRails.category }}</span>
     </div>
 
     <div class="hero-heading" appScrollReveal>
-      <span class="eyebrow">A BETTER WAY TO GET THERE</span>
-      <h1>MOVE.<br /><span>CONNECT.</span><br />DISCOVER<span class="period">.</span></h1>
-      <p>
-        A modern train-booking platform designed to make planning the next journey feel effortless.
-      </p>
+      <span class="eyebrow">{{ text().jiRails.eyebrow }}</span>
+      <h1>
+        {{ text().jiRails.heroTitle1 }}<br />
+        <span>{{ text().jiRails.heroTitle2 }}</span><br />
+        {{ text().jiRails.heroTitle3 }}<span class="period">.</span>
+      </h1>
+      <p>{{ text().jiRails.heroDescription }}</p>
     </div>
 
     <!-- HERO VISUAL -->
     <div class="hero-visual" appScrollReveal data-reveal="scale">
       <div class="visual-top">
-        <span>jiRails®</span>
-        <span>YOUR JOURNEY STARTS HERE</span>
+        <span>{{ text().jiRails.visualBrand }}</span>
+        <span>{{ text().jiRails.visualTagline }}</span>
       </div>
 
       <div class="route-decoration">
         <div class="route-line"></div>
         <span class="station station-start"></span>
         <span class="station station-end"></span>
-        <span class="route-label route-label-start">TBILISI</span>
-        <span class="route-label route-label-end">BATUMI</span>
+        <span class="route-label route-label-start">{{ text().jiRails.routeStart }}</span>
+        <span class="route-label route-label-end">{{ text().jiRails.routeEnd }}</span>
       </div>
 
       <div class="ticket">
         <div class="ticket-main">
           <div class="ticket-heading">
-            <span>jiRails® / BOARDING PASS</span>
+            <span>{{ text().jiRails.ticketHeading }}</span>
             <span>01 — 2026</span>
           </div>
 
           <div class="ticket-route">
             <div>
-              <span>FROM</span>
+              <span>{{ text().jiRails.ticketFrom }}</span>
               <strong>TBS</strong>
-              <small>TBILISI</small>
+              <small>{{ text().jiRails.routeStart }}</small>
             </div>
 
             <div class="ticket-arrow">→</div>
 
             <div>
-              <span>TO</span>
+              <span>{{ text().jiRails.ticketTo }}</span>
               <strong>BUS</strong>
-              <small>BATUMI</small>
+              <small>{{ text().jiRails.routeEnd }}</small>
             </div>
           </div>
 
           <div class="ticket-footer">
             <div>
-              <span>TRAVEL WITH</span>
+              <span>{{ text().jiRails.ticketTravelWith }}</span>
               <strong>jiRails</strong>
             </div>
             <div>
-              <span>STATUS</span>
-              <strong>READY TO GO</strong>
+              <span>{{ text().jiRails.ticketStatus }}</span>
+              <strong>{{ text().jiRails.ticketReady }}</strong>
             </div>
           </div>
         </div>
 
         <div class="ticket-stub">
-          <span>YOUR NEXT STOP</span>
+          <span>{{ text().jiRails.ticketNextStop }}</span>
           <strong>G O</strong>
           <div class="ticket-barcode"></div>
-          <small>JIRAILS / 2026</small>
+          <small>{{ text().jiRails.ticketCode }}</small>
         </div>
       </div>
 
       <div class="visual-bottom">
-        <span>LESS PLANNING. MORE EXPLORING.</span>
-        <span>TRAVEL DIFFERENTLY ↗</span>
+        <span>{{ text().jiRails.visualBottom1 }}</span>
+        <span>{{ text().jiRails.visualBottom2 }}</span>
       </div>
     </div>
 
     <div class="hero-details" appScrollReveal data-reveal="right">
       <div>
-        <span>ROLE</span>
-        <p>Frontend Development</p>
+        <span>{{ text().jiRails.roleLabel }}</span>
+        <p>{{ text().jiRails.role }}</p>
       </div>
       <div>
-        <span>STACK</span>
-        <p>Angular · TypeScript · SCSS</p>
+        <span>{{ text().jiRails.stackLabel }}</span>
+        <p>{{ text().jiRails.stack }}</p>
       </div>
       <div>
-        <span>TYPE</span>
-        <p>Train Booking Platform</p>
+        <span>{{ text().jiRails.typeLabel }}</span>
+        <p>{{ text().jiRails.type }}</p>
       </div>
     </div>
   </section>
@@ -97,27 +99,22 @@
   <!-- OVERVIEW -->
   <section class="case-overview container">
     <div class="section-marker" appScrollReveal>
-      <span>01 / OVERVIEW</span>
-      <span>THE IDEA</span>
+      <span>{{ text().jiRails.overviewMarker }}</span>
+      <span>{{ text().jiRails.overviewMarkerRight }}</span>
     </div>
 
     <div class="overview-content">
       <h2>
-        THE JOURNEY<br />
-        STARTS <span>BEFORE</span><br />
-        THE TRAIN.
+        {{ text().jiRails.overviewTitle1 }}<br />
+        {{ text().jiRails.overviewTitle2 }}
+        <span>{{ text().jiRails.overviewTitleAccent }}</span><br />
+        {{ text().jiRails.overviewTitle3 }}
       </h2>
 
       <div class="overview-copy" appScrollReveal data-reveal="right">
-        <p>
-          jiRails is a train-booking platform designed to simplify the way people explore routes,
-          check available journeys, and plan their travel.
-        </p>
-        <p>
-          The experience brings journey discovery and booking together in one intuitive interface,
-          making the process easier from the first search to the final reservation.
-        </p>
-        <span class="overview-note">PLAN THE ROUTE. ENJOY THE RIDE.</span>
+        <p>{{ text().jiRails.overviewP1 }}</p>
+        <p>{{ text().jiRails.overviewP2 }}</p>
+        <span class="overview-note">{{ text().jiRails.overviewNote }}</span>
       </div>
     </div>
   </section>
@@ -125,81 +122,84 @@
   <!-- FEATURES -->
   <section class="case-features container">
     <div class="section-marker" appScrollReveal>
-      <span>02 / FEATURES</span>
-      <span>THE EXPERIENCE</span>
+      <span>{{ text().jiRails.featuresMarker }}</span>
+      <span>{{ text().jiRails.featuresMarkerRight }}</span>
     </div>
 
     <div class="features-heading" appScrollReveal>
-      <h2>EVERY JOURNEY<br />HAS A STARTING POINT<span>.</span></h2>
-      <p>The essential tools for discovering and booking a train journey.</p>
+      <h2>
+        {{ text().jiRails.featuresTitle1 }}<br />
+        {{ text().jiRails.featuresTitle2 }}<span>.</span>
+      </h2>
+      <p>{{ text().jiRails.featuresDescription }}</p>
     </div>
 
     <div class="features-grid">
       <article class="feature-card feature-large" appScrollReveal>
-        <span class="feature-number">01</span>
+        <span class="feature-number">{{ text().jiRails.featureNumber1 }}</span>
 
         <div class="feature-art search-art">
-          <span class="art-label">FIND YOUR NEXT JOURNEY</span>
+          <span class="art-label">{{ text().jiRails.searchArtLabel }}</span>
           <div class="route-search">
             <div>
-              <small>FROM</small>
-              <strong>Tbilisi</strong>
+              <small>{{ text().jiRails.ticketFrom }}</small>
+              <strong>{{ text().jiRails.routeStart }}</strong>
             </div>
             <span>→</span>
             <div>
-              <small>TO</small>
-              <strong>Batumi</strong>
+              <small>{{ text().jiRails.ticketTo }}</small>
+              <strong>{{ text().jiRails.routeEnd }}</strong>
             </div>
           </div>
-          <span class="search-button">SEARCH ROUTES ↗</span>
+          <span class="search-button">{{ text().jiRails.searchButton }}</span>
         </div>
 
         <div class="feature-info">
-          <h3>Journey Search</h3>
-          <p>Explore available train journeys and find routes between destinations.</p>
+          <h3>{{ text().jiRails.featureTitle1 }}</h3>
+          <p>{{ text().jiRails.featureDescription1 }}</p>
         </div>
       </article>
 
       <article class="feature-card" appScrollReveal>
-        <span class="feature-number">02</span>
+        <span class="feature-number">{{ text().jiRails.featureNumber2 }}</span>
 
         <div class="feature-art schedule-art">
-          <span class="schedule-label">DEPARTURE BOARD</span>
+          <span class="schedule-label">{{ text().jiRails.scheduleLabel }}</span>
           <div class="schedule-row">
             <strong>08:00</strong>
             <span>TBS</span>
-            <span class="schedule-status">ON TIME</span>
+            <span class="schedule-status">{{ text().jiRails.scheduleStatus1 }}</span>
           </div>
           <div class="schedule-row">
             <strong>12:30</strong>
             <span>BUS</span>
-            <span class="schedule-status">AVAILABLE</span>
+            <span class="schedule-status">{{ text().jiRails.scheduleStatus2 }}</span>
           </div>
           <div class="schedule-row">
             <strong>17:45</strong>
             <span>TBS</span>
-            <span class="schedule-status">ON TIME</span>
+            <span class="schedule-status">{{ text().jiRails.scheduleStatus3 }}</span>
           </div>
         </div>
 
         <div class="feature-info">
-          <h3>Train Schedules</h3>
-          <p>View journey information and available departure options.</p>
+          <h3>{{ text().jiRails.featureTitle2 }}</h3>
+          <p>{{ text().jiRails.featureDescription2 }}</p>
         </div>
       </article>
 
       <article class="feature-card" appScrollReveal>
-        <span class="feature-number">03</span>
+        <span class="feature-number">{{ text().jiRails.featureNumber3 }}</span>
 
         <div class="feature-art booking-art">
           <span class="booking-check">✓</span>
-          <strong>BOOKED.</strong>
-          <small>YOUR JOURNEY AWAITS.</small>
+          <strong>{{ text().jiRails.bookingTitle }}</strong>
+          <small>{{ text().jiRails.bookingSubtitle }}</small>
         </div>
 
         <div class="feature-info">
-          <h3>Reservations</h3>
-          <p>Complete the booking flow and keep track of your reservations.</p>
+          <h3>{{ text().jiRails.featureTitle3 }}</h3>
+          <p>{{ text().jiRails.featureDescription3 }}</p>
         </div>
       </article>
     </div>
@@ -208,25 +208,22 @@
   <!-- DEVELOPMENT -->
   <section class="case-development container">
     <div class="section-marker" appScrollReveal>
-      <span>03 / DEVELOPMENT</span>
-      <span>UNDER THE HOOD</span>
+      <span>{{ text().jiRails.developmentMarker }}</span>
+      <span>{{ text().jiRails.developmentMarkerRight }}</span>
     </div>
 
     <div class="development-content">
       <div class="development-heading" appScrollReveal>
-        <span class="eyebrow">THE BUILD</span>
-        <h2>ENGINEERED<br />TO <span>CONNECT.</span></h2>
+        <span class="eyebrow">{{ text().jiRails.developmentEyebrow }}</span>
+        <h2>
+          {{ text().jiRails.developmentTitle1 }}<br />
+          <span>{{ text().jiRails.developmentTitle2 }}</span>
+        </h2>
       </div>
 
       <div class="development-copy" appScrollReveal data-reveal="right">
-        <p>
-          jiRails was developed with Angular and TypeScript, using a component-based architecture to
-          organize the booking experience.
-        </p>
-        <p>
-          The application communicates with a REST API to retrieve journey information and support
-          booking functionality, with SCSS defining its visual identity.
-        </p>
+        <p>{{ text().jiRails.developmentP1 }}</p>
+        <p>{{ text().jiRails.developmentP2 }}</p>
       </div>
     </div>
 
@@ -234,22 +231,22 @@
       <div class="tech-item">
         <span>01</span>
         <strong>Angular</strong>
-        <small>FRAMEWORK</small>
+        <small>{{ text().jiRails.techType1 }}</small>
       </div>
       <div class="tech-item">
         <span>02</span>
         <strong>TypeScript</strong>
-        <small>LANGUAGE</small>
+        <small>{{ text().jiRails.techType2 }}</small>
       </div>
       <div class="tech-item">
         <span>03</span>
         <strong>SCSS</strong>
-        <small>STYLING</small>
+        <small>{{ text().jiRails.techType3 }}</small>
       </div>
       <div class="tech-item">
         <span>04</span>
         <strong>REST API</strong>
-        <small>DATA</small>
+        <small>{{ text().jiRails.techType4 }}</small>
       </div>
     </div>
   </section>
@@ -257,13 +254,16 @@
   <!-- GALLERY -->
   <section class="case-gallery container">
     <div class="section-marker" appScrollReveal>
-      <span>04 / GALLERY</span>
-      <span>INSIDE JIRAILS</span>
+      <span>{{ text().jiRails.galleryMarker }}</span>
+      <span>{{ text().jiRails.galleryMarkerRight }}</span>
     </div>
 
     <div class="gallery-heading" appScrollReveal>
-      <h2>THE JOURNEY<br />THROUGH THE INTERFACE<span>.</span></h2>
-      <p>A closer look at the booking experience.</p>
+      <h2>
+        {{ text().jiRails.galleryTitle1 }}<br />
+        {{ text().jiRails.galleryTitle2 }}<span>.</span>
+      </h2>
+      <p>{{ text().jiRails.galleryDescription }}</p>
     </div>
 
     <div class="gallery-grid">
@@ -271,14 +271,14 @@
         <div class="gallery-image">
           <img
             src="/images/jiRails-homePage.png"
-            alt="jiRails homepage and train journey search"
+            [alt]="text().jiRails.galleryCaption1"
             loading="lazy"
           />
-          <span class="image-index">01 / HOME PAGE</span>
+          <span class="image-index">{{ text().jiRails.galleryImage1Label }}</span>
         </div>
         <figcaption>
           <span>01</span>
-          Homepage — Start your journey
+          {{ text().jiRails.galleryCaption1 }}
         </figcaption>
       </figure>
 
@@ -286,14 +286,14 @@
         <div class="gallery-image">
           <img
             src="/images/jiRails-trains.png"
-            alt="jiRails available train journeys"
+            [alt]="text().jiRails.galleryCaption2"
             loading="lazy"
           />
-          <span class="image-index">02 / JOURNEYS</span>
+          <span class="image-index">{{ text().jiRails.galleryImage2Label }}</span>
         </div>
         <figcaption>
           <span>02</span>
-          Train listings — Explore routes
+          {{ text().jiRails.galleryCaption2 }}
         </figcaption>
       </figure>
 
@@ -301,14 +301,14 @@
         <div class="gallery-image">
           <img
             src="/images/jiRails-booking.png"
-            alt="jiRails train booking interface"
+            [alt]="text().jiRails.galleryCaption3"
             loading="lazy"
           />
-          <span class="image-index">03 / BOOKING</span>
+          <span class="image-index">{{ text().jiRails.galleryImage3Label }}</span>
         </div>
         <figcaption>
           <span>03</span>
-          Booking — Reserve your journey
+          {{ text().jiRails.galleryCaption3 }}
         </figcaption>
       </figure>
     </div>
@@ -316,11 +316,11 @@
 
   <!-- NEXT PROJECT -->
   <section class="next-project container" appScrollReveal>
-    <span class="eyebrow">UP NEXT / PROJECT 04</span>
+    <span class="eyebrow">{{ text().jiRails.nextEyebrow }}</span>
 
     <a routerLink="/projects/ji-wok" class="next-project-link">
       <div>
-        <span>FOOD & HOSPITALITY · COMING SOON</span>
+        <span>{{ text().jiRails.nextLabel }}</span>
         <h2>jiWok<span>®</span></h2>
       </div>
       <span class="next-arrow">↗</span>

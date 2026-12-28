@@ -2,61 +2,67 @@
   <!-- HERO -->
   <section class="case-hero container">
     <div class="case-topline" appScrollReveal data-reveal="left">
-      <span>PROJECT 02 / 04</span>
-      <span>E-COMMERCE · 2026</span>
+      <span>{{ text().jiTech.projectNumber }}</span>
+      <span>{{ text().jiTech.category }}</span>
     </div>
 
     <div class="hero-heading" appScrollReveal>
-      <span class="eyebrow">THE DIGITAL TECH STORE</span>
-      <h1>TECH<br /><span>WITHOUT</span><br />LIMITS<span class="period">.</span></h1>
-      <p>
-        A modern e-commerce experience for discovering the tech that moves everyday life forward.
-      </p>
+      <span class="eyebrow">{{ text().jiTech.eyebrow }}</span>
+      <h1>
+        {{ text().jiTech.heroTitle1 }}<br />
+        <span>{{ text().jiTech.heroTitle2 }}</span><br />
+        {{ text().jiTech.heroTitle3 }}<span class="period">.</span>
+      </h1>
+      <p>{{ text().jiTech.heroDescription }}</p>
     </div>
 
     <div class="hero-visual" appScrollReveal data-reveal="scale">
       <div class="visual-top">
         <span>jiTech®</span>
-        <span>EST. 2026 — DIGITAL COMMERCE</span>
+        <span>{{ text().jiTech.visualEst }}</span>
       </div>
 
       <div class="visual-center">
-        <span class="visual-index">01 — THE FUTURE IS HERE</span>
+        <span class="visual-index">{{ text().jiTech.visualIndex }}</span>
+
         <div class="device device-laptop">
           <div class="device-screen">
             <span>ji<span>Tech</span></span>
-            <small>UPGRADE YOUR EVERYDAY.</small>
+            <small>{{ text().jiTech.laptopTagline }}</small>
           </div>
         </div>
+
         <div class="device device-phone">
           <div class="phone-screen">
             <span>j.</span>
-            <small>TECH<br />FOR LIFE.</small>
+            <small>{{ text().jiTech.phoneTagline }}</small>
           </div>
         </div>
+
         <div class="visual-orbit orbit-one"></div>
         <div class="visual-orbit orbit-two"></div>
-        <span class="visual-caption">DISCOVER WHAT'S NEXT ↗</span>
+
+        <span class="visual-caption">{{ text().jiTech.visualCaption }}</span>
       </div>
 
       <div class="visual-bottom">
-        <span>SMARTER SHOPPING.</span>
-        <span>BETTER TECHNOLOGY.</span>
+        <span>{{ text().jiTech.visualBottom1 }}</span>
+        <span>{{ text().jiTech.visualBottom2 }}</span>
       </div>
     </div>
 
     <div class="hero-details" appScrollReveal data-reveal="right">
       <div>
-        <span>ROLE</span>
-        <p>Frontend Development</p>
+        <span>{{ text().jiTech.role }}</span>
+        <p>{{ text().jiTech.roleValue }}</p>
       </div>
       <div>
-        <span>STACK</span>
+        <span>{{ text().jiTech.stack }}</span>
         <p>Angular · TypeScript · SCSS</p>
       </div>
       <div>
-        <span>TYPE</span>
-        <p>E-commerce Platform</p>
+        <span>{{ text().jiTech.type }}</span>
+        <p>{{ text().jiTech.typeValue }}</p>
       </div>
     </div>
   </section>
@@ -64,27 +70,22 @@
   <!-- OVERVIEW -->
   <section class="case-overview container">
     <div class="section-marker" appScrollReveal>
-      <span>01 / OVERVIEW</span>
-      <span>THE IDEA</span>
+      <span>{{ text().jiTech.overviewIndex }}</span>
+      <span>{{ text().jiTech.overviewLabel }}</span>
     </div>
 
     <div class="overview-content">
       <h2 appScrollReveal>
-        A STORE BUILT<br />
-        FOR THE <span>NEXT</span><br />
-        GENERATION.
+        {{ text().jiTech.overviewTitle1 }}<br />
+        {{ text().jiTech.overviewTitle2 }}
+        <span>{{ text().jiTech.overviewTitleAccent }}</span><br />
+        {{ text().jiTech.overviewTitle3 }}
       </h2>
 
       <div class="overview-copy" appScrollReveal data-reveal="right">
-        <p>
-          jiTech is a modern online technology store designed to make browsing and discovering
-          electronics feel effortless.
-        </p>
-        <p>
-          From smartphones and laptops to everyday accessories, the platform brings products
-          together in one organized, accessible shopping experience.
-        </p>
-        <span class="overview-note">BUILT WITH PURPOSE. DESIGNED TO EXPLORE.</span>
+        <p>{{ text().jiTech.overviewParagraph1 }}</p>
+        <p>{{ text().jiTech.overviewParagraph2 }}</p>
+        <span class="overview-note">{{ text().jiTech.overviewNote }}</span>
       </div>
     </div>
   </section>
@@ -92,56 +93,63 @@
   <!-- FEATURES -->
   <section class="case-features container">
     <div class="section-marker" appScrollReveal>
-      <span>02 / FEATURES</span>
-      <span>WHAT'S INSIDE</span>
+      <span>{{ text().jiTech.featuresIndex }}</span>
+      <span>{{ text().jiTech.featuresLabel }}</span>
     </div>
 
     <div class="features-heading" appScrollReveal>
-      <h2>MORE THAN<br />A PRODUCT GRID<span>.</span></h2>
-      <p>
-        A collection of features that turn a simple storefront into a complete shopping experience.
-      </p>
+      <h2>
+        {{ text().jiTech.featuresTitle1 }}<br />
+        {{ text().jiTech.featuresTitle2 }}<span>.</span>
+      </h2>
+      <p>{{ text().jiTech.featuresDescription }}</p>
     </div>
 
     <div class="features-grid">
       <article class="feature-card feature-large" appScrollReveal>
         <span class="feature-number">01</span>
+
         <div class="feature-art categories-art">
-          <span>SMARTPHONES</span>
-          <span>LAPTOPS</span>
-          <span>ACCESSORIES</span>
+          <span>{{ text().jiTech.smartphones }}</span>
+          <span>{{ text().jiTech.laptops }}</span>
+          <span>{{ text().jiTech.accessories }}</span>
           <span>+</span>
         </div>
+
         <div class="feature-info">
-          <h3>Product Discovery</h3>
-          <p>Browse products across organized categories and discover the right technology.</p>
+          <h3>{{ text().jiTech.productDiscovery }}</h3>
+          <p>{{ text().jiTech.productDiscoveryDescription }}</p>
         </div>
       </article>
 
       <article class="feature-card" appScrollReveal>
         <span class="feature-number">02</span>
+
         <div class="feature-art cart-art">
           <span class="cart-symbol">ji.</span>
-          <span class="cart-label">YOUR CART</span>
-          <span class="cart-count">01 ITEM</span>
+          <span class="cart-label">{{ text().jiTech.cartLabel }}</span>
+          <span class="cart-count">{{ text().jiTech.cartCount }}</span>
         </div>
+
         <div class="feature-info">
-          <h3>Shopping Cart</h3>
-          <p>Add products and manage your shopping selections.</p>
+          <h3>{{ text().jiTech.shoppingCart }}</h3>
+          <p>{{ text().jiTech.shoppingCartDescription }}</p>
         </div>
       </article>
 
       <article class="feature-card" appScrollReveal>
         <span class="feature-number">03</span>
+
         <div class="feature-art account-art">
           <span class="account-circle">J</span>
-          <span>YOUR ACCOUNT</span>
+          <span>{{ text().jiTech.accountLabel }}</span>
           <span class="account-line"></span>
           <span class="account-line short"></span>
         </div>
+
         <div class="feature-info">
-          <h3>User Authentication</h3>
-          <p>A dedicated account experience with authentication flows.</p>
+          <h3>{{ text().jiTech.authentication }}</h3>
+          <p>{{ text().jiTech.authenticationDescription }}</p>
         </div>
       </article>
     </div>
@@ -150,25 +158,22 @@
   <!-- DEVELOPMENT -->
   <section class="case-development container">
     <div class="section-marker" appScrollReveal>
-      <span>03 / DEVELOPMENT</span>
-      <span>UNDER THE HOOD</span>
+      <span>{{ text().jiTech.developmentIndex }}</span>
+      <span>{{ text().jiTech.developmentLabel }}</span>
     </div>
 
     <div class="development-content">
       <div class="development-heading" appScrollReveal>
-        <span class="eyebrow">THE BUILD</span>
-        <h2>BUILT WITH<br /><span>INTENTION.</span></h2>
+        <span class="eyebrow">{{ text().jiTech.developmentEyebrow }}</span>
+        <h2>
+          {{ text().jiTech.developmentTitle1 }}<br />
+          <span>{{ text().jiTech.developmentTitle2 }}</span>
+        </h2>
       </div>
 
       <div class="development-copy" appScrollReveal data-reveal="right">
-        <p>
-          Developed with Angular and TypeScript, jiTech uses a component-based structure to keep the
-          interface organized and maintainable.
-        </p>
-        <p>
-          SCSS handles the visual system, while reusable components keep the experience consistent
-          across the storefront.
-        </p>
+        <p>{{ text().jiTech.developmentParagraph1 }}</p>
+        <p>{{ text().jiTech.developmentParagraph2 }}</p>
       </div>
     </div>
 
@@ -176,22 +181,25 @@
       <div class="tech-item">
         <span>01</span>
         <strong>Angular</strong>
-        <small>FRAMEWORK</small>
+        <small>{{ text().jiTech.framework }}</small>
       </div>
+
       <div class="tech-item">
         <span>02</span>
         <strong>TypeScript</strong>
-        <small>LANGUAGE</small>
+        <small>{{ text().jiTech.language }}</small>
       </div>
+
       <div class="tech-item">
         <span>03</span>
         <strong>SCSS</strong>
-        <small>STYLING</small>
+        <small>{{ text().jiTech.styling }}</small>
       </div>
+
       <div class="tech-item">
         <span>04</span>
         <strong>REST API</strong>
-        <small>DATA</small>
+        <small>{{ text().jiTech.data }}</small>
       </div>
     </div>
   </section>
@@ -199,45 +207,40 @@
   <!-- GALLERY -->
   <section class="case-gallery container">
     <div class="section-marker" appScrollReveal>
-      <span>04 / GALLERY</span>
-      <span>INSIDE JITECH</span>
+      <span>{{ text().jiTech.galleryIndex }}</span>
+      <span>{{ text().jiTech.galleryLabel }}</span>
     </div>
 
     <div class="gallery-heading" appScrollReveal>
-      <h2>THE INTERFACE<br />IN ACTION<span>.</span></h2>
-      <p>A closer look at the shopping experience.</p>
+      <h2>
+        {{ text().jiTech.galleryTitle1 }}<br />
+        {{ text().jiTech.galleryTitle2 }}<span>.</span>
+      </h2>
+      <p>{{ text().jiTech.galleryDescription }}</p>
     </div>
 
     <div class="gallery-grid">
       <!-- HOMEPAGE -->
       <figure class="gallery-item gallery-main" appScrollReveal>
         <div class="gallery-image">
-          <img
-            src="/images/jiTech-homePage.png"
-            alt="jiTech homepage and online storefront"
-            loading="lazy"
-          />
-          <span class="image-index">01 / HOME PAGE</span>
+          <img src="/images/jiTech-homePage.png" [alt]="text().jiTech.homeAlt" loading="lazy" />
+          <span class="image-index">01 / {{ text().jiTech.homePage }}</span>
         </div>
         <figcaption>
           <span>01</span>
-          Homepage — The storefront
+          {{ text().jiTech.homeCaption }}
         </figcaption>
       </figure>
 
       <!-- PRODUCTS -->
       <figure class="gallery-item" appScrollReveal>
         <div class="gallery-image">
-          <img
-            src="/images/jiTech-products.png"
-            alt="jiTech product listing and category browsing"
-            loading="lazy"
-          />
-          <span class="image-index">02 / PRODUCTS</span>
+          <img src="/images/jiTech-products.png" [alt]="text().jiTech.productsAlt" loading="lazy" />
+          <span class="image-index">02 / {{ text().jiTech.products }}</span>
         </div>
         <figcaption>
           <span>02</span>
-          Products — Product discovery
+          {{ text().jiTech.productsCaption }}
         </figcaption>
       </figure>
 
@@ -246,14 +249,14 @@
         <div class="gallery-image">
           <img
             src="/images/jiTech-productDetails.png"
-            alt="jiTech product details page"
+            [alt]="text().jiTech.detailsAlt"
             loading="lazy"
           />
-          <span class="image-index">03 / DETAILS</span>
+          <span class="image-index">03 / {{ text().jiTech.details }}</span>
         </div>
         <figcaption>
           <span>03</span>
-          Product details — The details
+          {{ text().jiTech.detailsCaption }}
         </figcaption>
       </figure>
     </div>
@@ -261,10 +264,11 @@
 
   <!-- NEXT PROJECT -->
   <section class="next-project container" appScrollReveal>
-    <span class="eyebrow">UP NEXT / PROJECT 03</span>
+    <span class="eyebrow">{{ text().jiTech.nextUp }}</span>
+
     <a routerLink="/projects/ji-rails" class="next-project-link">
       <div>
-        <span>TRANSPORTATION · BOOKING PLATFORM</span>
+        <span>{{ text().jiTech.nextProjectCategory }}</span>
         <h2>jiRails<span>®</span></h2>
       </div>
       <span class="next-arrow">↗</span>

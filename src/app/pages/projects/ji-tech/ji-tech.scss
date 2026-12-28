@@ -996,3 +996,254 @@
     transition: none;
   }
 }
+
+// ==========================================
+// GEORGIAN TYPOGRAPHY
+// ==========================================
+
+:host-context(html[lang='ka']) {
+  .jitech {
+    .section-marker,
+    .case-topline,
+    .eyebrow {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    .section-marker,
+    .case-topline {
+      font-size: 0.7rem;
+    }
+
+    // HERO
+
+    .hero-heading {
+      h1 {
+        font-size: clamp(3.5rem, 10vw, 9rem);
+        line-height: 1.05;
+        letter-spacing: -0.055em;
+      }
+
+      p {
+        line-height: 1.8;
+      }
+    }
+
+    .visual-top,
+    .visual-bottom {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    .visual-index,
+    .visual-caption {
+      font-size: 0.6rem;
+      letter-spacing: 0;
+    }
+
+    .device-laptop .device-screen small {
+      font-size: 0.6rem;
+      letter-spacing: 0;
+      text-align: center;
+    }
+
+    .device-phone .phone-screen small {
+      font-size: 0.5rem;
+      letter-spacing: 0;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .hero-details {
+      span {
+        letter-spacing: 0;
+      }
+
+      p {
+        line-height: 1.6;
+      }
+    }
+
+    // OVERVIEW
+
+    .overview-content {
+      h2 {
+        font-size: clamp(2.5rem, 6vw, 5.5rem);
+        line-height: 1.15;
+        letter-spacing: -0.055em;
+      }
+    }
+
+    .overview-copy {
+      p {
+        line-height: 1.8;
+      }
+
+      .overview-note {
+        font-size: 0.65rem;
+        letter-spacing: 0;
+        line-height: 1.6;
+      }
+    }
+
+    // FEATURES
+
+    .features-heading,
+    .gallery-heading {
+      h2 {
+        font-size: clamp(2.5rem, 6vw, 5.5rem);
+        line-height: 1.15;
+        letter-spacing: -0.055em;
+      }
+
+      p {
+        line-height: 1.8;
+      }
+    }
+
+    .feature-art {
+      span {
+        letter-spacing: 0;
+        line-height: 1.5;
+      }
+    }
+
+    .categories-art {
+      span {
+        font-size: clamp(0.9rem, 1.6vw, 1.4rem);
+      }
+
+      span:last-child {
+        font-size: 3rem;
+      }
+    }
+
+    .cart-art {
+      .cart-label,
+      .cart-count {
+        font-size: 0.65rem;
+      }
+    }
+
+    .feature-info {
+      h3 {
+        font-size: 1.2rem;
+        line-height: 1.5;
+        letter-spacing: -0.03em;
+      }
+
+      p {
+        line-height: 1.8;
+      }
+    }
+
+    // DEVELOPMENT
+
+    .development-heading {
+      h2 {
+        font-size: clamp(2.8rem, 7vw, 6rem);
+        line-height: 1.15;
+        letter-spacing: -0.055em;
+      }
+    }
+
+    .development-copy p {
+      line-height: 1.8;
+    }
+
+    .tech-item {
+      span,
+      small {
+        letter-spacing: 0;
+      }
+
+      strong {
+        letter-spacing: -0.03em;
+      }
+    }
+
+    // GALLERY
+
+    .gallery-heading {
+      h2 {
+        font-size: clamp(2.5rem, 6vw, 5.5rem);
+      }
+    }
+
+    .gallery-item figcaption {
+      line-height: 1.6;
+    }
+
+    .image-index {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    // NEXT PROJECT
+
+    .next-project-link {
+      > div > span {
+        letter-spacing: 0;
+        line-height: 1.6;
+      }
+
+      h2 {
+        letter-spacing: -0.06em;
+      }
+    }
+
+    // TABLET
+
+    @media (max-width: 900px) {
+      .overview-content h2,
+      .development-heading h2 {
+        font-size: clamp(2.8rem, 7vw, 5rem);
+      }
+    }
+
+    // MOBILE
+
+    @media (max-width: 600px) {
+      .hero-heading {
+        h1 {
+          font-size: clamp(2.7rem, 12vw, 4.5rem);
+          line-height: 1.15;
+        }
+      }
+
+      .visual-top,
+      .visual-bottom {
+        font-size: 0.55rem;
+      }
+
+      .visual-index,
+      .visual-caption {
+        font-size: 0.48rem;
+      }
+
+      .overview-content h2,
+      .features-heading h2,
+      .gallery-heading h2 {
+        font-size: clamp(2.5rem, 11vw, 4.5rem);
+      }
+
+      .development-heading h2 {
+        font-size: clamp(2.8rem, 12vw, 4.5rem);
+      }
+
+      .feature-info h3 {
+        font-size: 1.15rem;
+      }
+
+      .next-project-link {
+        > div > span {
+          font-size: 0.6rem;
+        }
+
+        h2 {
+          font-size: clamp(3.5rem, 15vw, 5rem);
+        }
+      }
+    }
+  }
+}

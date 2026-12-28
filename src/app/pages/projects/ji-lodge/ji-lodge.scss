@@ -692,3 +692,141 @@
     transition-delay: 360ms;
   }
 }
+
+// ==========================================
+// GEORGIAN TYPOGRAPHY
+// ==========================================
+
+:host-context(html[lang='ka']) {
+  .case-study {
+    .case-topline,
+    .eyebrow,
+    .section-index,
+    .project-meta span,
+    .preview-bar,
+    .preview-footer,
+    .feature-number,
+    .next-project > span,
+    .next-project a div > span {
+      letter-spacing: 0;
+      line-height: 1.5;
+    }
+
+    .case-topline,
+    .section-index {
+      font-size: 0.75rem;
+    }
+
+    .case-heading {
+      h1 {
+        font-size: clamp(5rem, 17vw, 15rem);
+        letter-spacing: -0.07em;
+      }
+    }
+
+    .hero-subtitle {
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      line-height: 1.2;
+      letter-spacing: -0.04em;
+    }
+
+    .preview-content {
+      > span {
+        letter-spacing: 0;
+        line-height: 1.6;
+      }
+
+      h2 {
+        font-size: clamp(2.8rem, 8vw, 6.5rem);
+        line-height: 1.1;
+        letter-spacing: -0.06em;
+      }
+    }
+
+    .preview-bar,
+    .preview-footer {
+      font-size: 0.65rem;
+    }
+
+    .hero-details > p {
+      line-height: 1.8;
+    }
+
+    .action-primary,
+    .action-secondary {
+      font-size: 0.7rem;
+      letter-spacing: 0;
+    }
+
+    .project-meta strong {
+      line-height: 1.5;
+    }
+
+    .overview-content,
+    .development-content {
+      h2 {
+        font-size: clamp(2.7rem, 6vw, 5.5rem);
+        line-height: 1.2;
+        letter-spacing: -0.055em;
+      }
+    }
+
+    .overview-description,
+    .development-copy {
+      line-height: 1.8;
+    }
+
+    .feature-card {
+      h3 {
+        font-size: 1.4rem;
+        line-height: 1.4;
+      }
+
+      p {
+        line-height: 1.8;
+      }
+    }
+
+    .tech-stack span {
+      letter-spacing: 0;
+    }
+
+    .gallery-intro {
+      h2 {
+        font-size: clamp(2.8rem, 6vw, 5.5rem);
+        letter-spacing: -0.055em;
+      }
+
+      p {
+        line-height: 1.7;
+      }
+    }
+
+    .gallery-label {
+      letter-spacing: 0;
+    }
+
+    .next-project h2 {
+      font-size: clamp(3.5rem, 9vw, 8rem);
+      letter-spacing: -0.07em;
+    }
+
+    @media (max-width: 600px) {
+      .case-heading h1 {
+        font-size: clamp(4.5rem, 19vw, 7rem);
+      }
+
+      .preview-content h2 {
+        font-size: clamp(2.5rem, 11vw, 4.5rem);
+      }
+
+      .section-index {
+        font-size: 0.65rem;
+      }
+
+      .feature-card h3 {
+        font-size: 1.3rem;
+      }
+    }
+  }
+}

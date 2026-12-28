@@ -1,30 +1,24 @@
-
 <main class="ji-wok">
   <section class="coming-soon container">
-    <span class="eyebrow">JIGGY® / PROJECT 04</span>
+    <span class="eyebrow">{{ text().jiWok.eyebrow }}</span>
 
     <div class="coming-content">
-      <span class="coming-label">CURRENTLY COOKING</span>
+      <span class="coming-label">{{ text().jiWok.comingLabel }}</span>
 
       <h1>
-        SOMETHING<br />
-        TASTY IS<br />
-        <span>COMING SOON.</span>
+        {{ text().jiWok.title1 }}<br />
+        {{ text().jiWok.title2 }}<br />
+        <span>{{ text().jiWok.titleAccent }}</span>
       </h1>
 
-      <p>
-        A new restaurant experience is in the works.
-        Stay tuned — jiWok is coming to life.
-      </p>
+      <p>{{ text().jiWok.description }}</p>
 
-      <a routerLink="/projects" class="back-link">
-        <span>←</span> BACK TO PROJECTS
-      </a>
+      <a routerLink="/projects" class="back-link"> <span>←</span> {{ text().jiWok.backLink }} </a>
     </div>
 
     <div class="coming-bottom">
-      <span>JIWOK®</span>
-      <span>WORK IN PROGRESS · 2026</span>
+      <span>{{ text().jiWok.bottomBrand }}</span>
+      <span>{{ text().jiWok.bottomStatus }}</span>
     </div>
   </section>
 </main>
