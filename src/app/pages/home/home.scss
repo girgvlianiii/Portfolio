@@ -393,7 +393,7 @@
   letter-spacing: 0.2em;
 }
 
-// Just Because
+// jiWok
 
 .just-visual {
   background: #d9c9ed;
@@ -653,8 +653,6 @@
 }
 
 @media (max-width: 700px) {
-  // HERO
-
   .hero {
     min-height: auto;
     padding-top: 35px;
@@ -723,8 +721,6 @@
     gap: 20px;
   }
 
-  // WORK
-
   .work {
     padding-block: 75px;
   }
@@ -757,8 +753,6 @@
     font-size: 1.45rem;
   }
 
-  // STACK
-
   .stack {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -772,8 +766,6 @@
   .stack-item {
     padding-block: 17px;
   }
-
-  // CONTACT
 
   .contact {
     padding-bottom: 60px;
@@ -873,6 +865,178 @@
 
     &:nth-child(6) {
       transition-delay: 400ms;
+    }
+  }
+}
+
+// ==========================================
+// GEORGIAN TYPOGRAPHY
+// ==========================================
+
+:host-context(html[lang='ka']) {
+  .eyebrow,
+  .text-link,
+  .hero-index,
+  .button,
+  .visual-label,
+  .project-tags span,
+  .contact-button {
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+
+  // HERO
+
+  .hero-heading h1 {
+    font-size: clamp(3.5rem, 7.5vw, 7rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+  }
+
+  .heading-second {
+    white-space: normal;
+  }
+
+  .hero-side-note p {
+    line-height: 1.8;
+  }
+
+  .hero-description {
+    line-height: 1.9;
+  }
+
+  .decoration-circle span {
+    letter-spacing: 0;
+    font-size: 0.7rem;
+  }
+
+  // SELECTED WORK
+
+  .section-heading h2 {
+    font-size: clamp(2.8rem, 5.5vw, 5.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+  }
+
+  .visual-caption,
+  .rails-destination {
+    letter-spacing: 0;
+    text-align: center;
+  }
+
+  .visual-label {
+    max-width: calc(100% - 48px);
+    overflow-wrap: anywhere;
+  }
+
+  .project-info {
+    p {
+      line-height: 1.8;
+    }
+
+    h3 {
+      letter-spacing: 0;
+    }
+  }
+
+  // TECH STACK
+
+  .stack-heading h2 {
+    font-size: clamp(2.8rem, 4.8vw, 5rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+  }
+
+  .stack-heading p {
+    line-height: 1.9;
+  }
+
+  .stack-name {
+    letter-spacing: 0;
+  }
+
+  // CONTACT
+
+  .contact-inner h2 {
+    font-size: clamp(2.8rem, 6.5vw, 6.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+  }
+
+  .contact-bottom p {
+    line-height: 1.9;
+  }
+}
+
+// ==========================================
+// GEORGIAN MOBILE ADJUSTMENTS
+// ==========================================
+
+@media (max-width: 700px) {
+  :host-context(html[lang='ka']) {
+    .hero-heading h1 {
+      font-size: clamp(2.6rem, 9vw, 4.5rem);
+      line-height: 1.25;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2.7rem, 10vw, 4.5rem);
+    }
+
+    .stack-heading h2 {
+      font-size: clamp(2.7rem, 9.5vw, 4.5rem);
+    }
+
+    .contact-inner h2 {
+      font-size: clamp(2.5rem, 9vw, 4.3rem);
+      line-height: 1.25;
+    }
+
+    .hero-description,
+    .project-info p,
+    .stack-heading p,
+    .contact-bottom p {
+      line-height: 1.85;
+    }
+
+    .visual-label {
+      font-size: 0.6rem;
+      text-align: center;
+    }
+  }
+}
+
+// ==========================================
+// GEORGIAN SMALL MOBILE
+// ==========================================
+
+@media (max-width: 380px) {
+  :host-context(html[lang='ka']) {
+    .hero-heading h1 {
+      font-size: 2.35rem;
+    }
+
+    .section-heading h2,
+    .stack-heading h2 {
+      font-size: 2.5rem;
+    }
+
+    .contact-inner h2 {
+      font-size: 2.3rem;
+    }
+
+    .hero-top {
+      align-items: flex-start;
+      gap: 12px;
+
+      .eyebrow {
+        max-width: 220px;
+        line-height: 1.6;
+      }
+    }
+
+    .project-info {
+      gap: 10px;
     }
   }
 }
