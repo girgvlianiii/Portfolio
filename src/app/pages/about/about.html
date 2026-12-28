@@ -1,38 +1,33 @@
-
 <main class="about-page">
-
   <!-- HERO -->
   <section class="about-hero container">
     <div class="about-topline">
-      <span>GET TO KNOW ME / 2026</span>
-      <span>01 — THE PERSON</span>
+      <span>{{ text().about.heroTop }}</span>
+      <span>{{ text().about.heroIndex }}</span>
     </div>
 
     <div class="about-hero-content">
       <div class="about-intro" appScrollReveal>
-        <span class="eyebrow">A DEVELOPER WITH CURIOSITY</span>
+        <span class="eyebrow">{{ text().about.heroEyebrow }}</span>
 
         <h1>
-          HEY, I'M<br />
+          {{ text().about.heroGreeting }}<br />
           <span>JIGGY.</span>
           <span class="hero-star">✳</span>
         </h1>
 
-        <p>
-          Frontend developer in progress. Curious by nature,
-          design-focused by choice, and always building something new.
-        </p>
+        <p>{{ text().about.heroDescription }}</p>
       </div>
 
       <div class="about-sticker" appScrollReveal>
-        <span class="sticker-top">CURRENTLY</span>
-        <strong>LEARNING<br />& BUILDING</strong>
-        <span class="sticker-bottom">TBILISI, GEORGIA ↗</span>
+        <span class="sticker-top">{{ text().about.stickerTop }}</span>
+        <strong>{{ text().about.stickerMain }}</strong>
+        <span class="sticker-bottom">{{ text().about.stickerBottom }}</span>
       </div>
     </div>
 
     <div class="about-hero-bottom">
-      <span>SCROLL TO GET THE STORY</span>
+      <span>{{ text().about.heroScroll }}</span>
       <span>↓</span>
     </div>
   </section>
@@ -40,36 +35,30 @@
   <!-- ORIGIN STORY -->
   <section class="origin-section container">
     <div class="section-marker" appScrollReveal>
-      <span>01 / THE BEGINNING</span>
-      <span>EVERYTHING STARTED SOMEWHERE</span>
+      <span>{{ text().about.originMarker }}</span>
+      <span>{{ text().about.originMarkerRight }}</span>
     </div>
 
     <div class="origin-grid">
       <div class="origin-heading" appScrollReveal>
-        <span class="eyebrow">A LITTLE BACKSTORY</span>
+        <span class="eyebrow">{{ text().about.originEyebrow }}</span>
+
         <h2>
-          IT STARTED<br />
-          WITH <span>IRON MAN.</span>
+          {{ text().about.originTitle }}<br />
+          <span>{{ text().about.originTitleAccent }}</span>
         </h2>
-        <span class="origin-age">AGE 07 · FIRST INSPIRATION</span>
+
+        <span class="origin-age">{{ text().about.originAge }}</span>
       </div>
 
       <div class="origin-copy" appScrollReveal>
-        <p>
-          I was seven when I first watched Iron Man. I've always
-          liked computers, but seeing technology presented that way
-          made me even more curious about what you could create with it.
-        </p>
+        <p>{{ text().about.originParagraph1 }}</p>
 
-        <p>
-          That curiosity eventually led me to programming.
-          What started as an interest in computers became something
-          I wanted to understand, learn and build with.
-        </p>
+        <p>{{ text().about.originParagraph2 }}</p>
 
         <div class="origin-note">
-          <span>THE SPARK</span>
-          <strong>FROM WATCHING TECHNOLOGY TO BUILDING WITH IT.</strong>
+          <span>{{ text().about.originNoteLabel }}</span>
+          <strong>{{ text().about.originNote }}</strong>
         </div>
       </div>
     </div>
@@ -78,126 +67,107 @@
   <!-- JOURNEY -->
   <section class="journey-section container">
     <div class="section-marker" appScrollReveal>
-      <span>02 / THE JOURNEY</span>
-      <span>ONE STEP AT A TIME</span>
+      <span>{{ text().about.journeyMarker }}</span>
+      <span>{{ text().about.journeyMarkerRight }}</span>
     </div>
 
     <div class="journey-heading" appScrollReveal>
-      <h2>LEARNING BY<br /><span>BUILDING.</span></h2>
-      <p>
-        I joined IT Academy STEP to study full-stack development.
-        Here's how my frontend journey has unfolded so far.
-      </p>
+      <h2>
+        {{ text().about.journeyTitle }}<br />
+        <span>{{ text().about.journeyTitleAccent }}</span>
+      </h2>
+
+      <p>{{ text().about.journeyDescription }}</p>
     </div>
 
     <div class="journey-timeline">
-
       <article class="timeline-item" appScrollReveal>
         <span class="timeline-number">01</span>
+
         <div class="timeline-content">
-          <span class="timeline-label">THE FOUNDATION</span>
-          <h3>HTML & SCSS</h3>
-          <p>
-            Learning how websites are structured and styled,
-            building the foundation for everything that followed.
-          </p>
+          <span class="timeline-label">{{ text().about.timeline1Label }}</span>
+          <h3>{{ text().about.timeline1Title }}</h3>
+          <p>{{ text().about.timeline1Description }}</p>
         </div>
-        <span class="timeline-tag">STRUCTURE · STYLE</span>
+
+        <span class="timeline-tag">{{ text().about.timeline1Tag }}</span>
       </article>
 
       <article class="timeline-item" appScrollReveal>
         <span class="timeline-number">02</span>
+
         <div class="timeline-content">
-          <span class="timeline-label">MAKING THINGS WORK</span>
-          <h3>JAVASCRIPT</h3>
-          <p>
-            Moving beyond static pages and learning how to make
-            interfaces interactive and functional.
-          </p>
+          <span class="timeline-label">{{ text().about.timeline2Label }}</span>
+          <h3>{{ text().about.timeline2Title }}</h3>
+          <p>{{ text().about.timeline2Description }}</p>
         </div>
-        <span class="timeline-tag">LOGIC · INTERACTION</span>
+
+        <span class="timeline-tag">{{ text().about.timeline2Tag }}</span>
       </article>
 
       <article class="timeline-item" appScrollReveal>
         <span class="timeline-number">03</span>
+
         <div class="timeline-content">
-          <span class="timeline-label">GOING FURTHER</span>
-          <h3>TYPESCRIPT & ANGULAR</h3>
-          <p>
-            Exploring component-based development, application
-            architecture, routing and building larger projects.
-          </p>
+          <span class="timeline-label">{{ text().about.timeline3Label }}</span>
+          <h3>{{ text().about.timeline3Title }}</h3>
+          <p>{{ text().about.timeline3Description }}</p>
         </div>
-        <span class="timeline-tag">APPLICATIONS · FRAMEWORKS</span>
+
+        <span class="timeline-tag">{{ text().about.timeline3Tag }}</span>
       </article>
 
       <article class="timeline-item timeline-current" appScrollReveal>
         <span class="timeline-number">04</span>
-        <div class="timeline-content">
-          <span class="timeline-label">RIGHT NOW</span>
-          <h3>KEEPING THE BASICS STRONG.</h3>
-          <p>
-            Deepening my understanding of the fundamentals,
-            experimenting with projects and becoming a better developer.
-          </p>
-        </div>
-        <span class="timeline-tag">IN PROGRESS ↗</span>
-      </article>
 
+        <div class="timeline-content">
+          <span class="timeline-label">{{ text().about.timeline4Label }}</span>
+          <h3>{{ text().about.timeline4Title }}</h3>
+          <p>{{ text().about.timeline4Description }}</p>
+        </div>
+
+        <span class="timeline-tag">{{ text().about.timeline4Tag }}</span>
+      </article>
     </div>
   </section>
 
   <!-- PHILOSOPHY -->
   <section class="philosophy-section container">
     <div class="section-marker" appScrollReveal>
-      <span>03 / HOW I THINK</span>
-      <span>MY APPROACH TO DEVELOPMENT</span>
+      <span>{{ text().about.philosophyMarker }}</span>
+      <span>{{ text().about.philosophyMarkerRight }}</span>
     </div>
 
     <div class="philosophy-content" appScrollReveal>
-      <span class="eyebrow">A SMALL THING I BELIEVE IN</span>
+      <span class="eyebrow">{{ text().about.philosophyEyebrow }}</span>
 
       <h2>
-        FRAMEWORKS<br />
-        CHANGE.<br />
-        <span>FUNDAMENTALS</span><br />
-        STAY.
+        {{ text().about.philosophyTitle1 }}<br />
+        {{ text().about.philosophyTitle2 }}<br />
+        <span>{{ text().about.philosophyTitle3 }}</span><br />
+        {{ text().about.philosophyTitle4 }}
       </h2>
 
-      <p>
-        I'm focused on understanding HTML, CSS and JavaScript
-        rather than relying on frameworks to do everything for me.
-        Tools will evolve, but knowing the fundamentals gives me
-        something solid to build on.
-      </p>
+      <p>{{ text().about.philosophyDescription }}</p>
     </div>
 
     <div class="approach-grid">
       <article class="approach-card" appScrollReveal>
         <span>01</span>
-        <h3>DESIGN MATTERS.</h3>
-        <p>
-          I care about visual details, layouts, typography
-          and making interfaces feel intentional.
-        </p>
+        <h3>{{ text().about.approach1Title }}</h3>
+        <p>{{ text().about.approach1Description }}</p>
       </article>
 
       <article class="approach-card" appScrollReveal>
         <span>02</span>
-        <h3>KEEP IT SIMPLE.</h3>
-        <p>
-          Users shouldn't have to figure out how a website works.
-          Good experiences should feel natural.
-        </p>
+        <h3>{{ text().about.approach2Title }}</h3>
+        <p>{{ text().about.approach2Description }}</p>
       </article>
 
       <article class="approach-card" appScrollReveal>
         <span>03</span>
-        <h3>ALWAYS EXPERIMENT.</h3>
-        <p>
-          Every project is a chance to try something new,
-          learn a skill and improve my process.
-        </p>
+        <h3>{{ text().about.approach3Title }}</h3>
+        <p>{{ text().about.approach3Description }}</p>
       </article>
     </div>
   </section>
@@ -205,52 +175,57 @@
   <!-- OUTSIDE CODE -->
   <section class="outside-section container">
     <div class="section-marker" appScrollReveal>
-      <span>04 / OUTSIDE THE SCREEN</span>
-      <span>THE OTHER SIDE OF ME</span>
+      <span>{{ text().about.outsideMarker }}</span>
+      <span>{{ text().about.outsideMarkerRight }}</span>
     </div>
 
     <div class="outside-heading" appScrollReveal>
-      <h2>NOT JUST<br />ABOUT <span>CODE.</span></h2>
-      <p>
-        When I'm not building websites, you'll probably find me
-        doing one of these things.
-      </p>
+      <h2>
+        {{ text().about.outsideTitle }}<br />
+        <span>{{ text().about.outsideTitleAccent }}</span>
+      </h2>
+
+      <p>{{ text().about.outsideDescription }}</p>
     </div>
 
     <div class="interests-grid">
       <article class="interest-card interest-games" appScrollReveal>
         <span class="interest-number">01</span>
         <div class="interest-symbol">✳</div>
+
         <div>
-          <span>PLAYER ONE</span>
-          <h3>GAMING.</h3>
+          <span>{{ text().about.interest1Label }}</span>
+          <h3>{{ text().about.interest1Title }}</h3>
         </div>
       </article>
 
       <article class="interest-card interest-movies" appScrollReveal>
         <span class="interest-number">02</span>
         <div class="interest-symbol">✦</div>
+
         <div>
-          <span>ONE MORE EPISODE</span>
-          <h3>MOVIES & TV.</h3>
+          <span>{{ text().about.interest2Label }}</span>
+          <h3>{{ text().about.interest2Title }}</h3>
         </div>
       </article>
 
       <article class="interest-card interest-anime" appScrollReveal>
         <span class="interest-number">03</span>
         <div class="interest-symbol">✧</div>
+
         <div>
-          <span>EVERY NOW AND THEN</span>
-          <h3>ANIME.</h3>
+          <span>{{ text().about.interest3Label }}</span>
+          <h3>{{ text().about.interest3Title }}</h3>
         </div>
       </article>
 
       <article class="interest-card interest-gym" appScrollReveal>
         <span class="interest-number">04</span>
         <div class="interest-symbol">↗</div>
+
         <div>
-          <span>SHOW UP. PUT IN THE WORK.</span>
-          <h3>THE GYM.</h3>
+          <span>{{ text().about.interest4Label }}</span>
+          <h3>{{ text().about.interest4Title }}</h3>
         </div>
       </article>
     </div>
@@ -259,25 +234,20 @@
   <!-- NEXT CHAPTER -->
   <section class="about-contact container">
     <div class="contact-card" appScrollReveal>
-      <span class="eyebrow">05 / WHAT'S NEXT?</span>
+      <span class="eyebrow">{{ text().about.contactEyebrow }}</span>
 
       <h2>
-        READY FOR<br />
-        THE <span>NEXT LEVEL.</span>
+        {{ text().about.contactTitle }}<br />
+        <span>{{ text().about.contactTitleAccent }}</span>
       </h2>
 
-      <p>
-        I'm looking for my first professional frontend development
-        opportunity. Somewhere I can contribute, learn from others
-        and keep growing.
-      </p>
+      <p>{{ text().about.contactDescription }}</p>
 
       <a routerLink="/contact" class="contact-link">
-        LET'S TALK <span>↗</span>
+        {{ text().about.contactButton }} <span>↗</span>
       </a>
 
       <span class="contact-decoration">JIGGY®</span>
     </div>
   </section>
-
 </main>

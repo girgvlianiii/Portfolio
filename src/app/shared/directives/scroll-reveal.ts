@@ -17,8 +17,8 @@ export class ScrollReveal implements OnInit, OnDestroy {
         }
       },
       {
-        threshold: 0.25,
-        rootMargin: '0px 0px -150px 0px',
+        threshold: 0.15,
+        rootMargin: '0px 0px -100px 0px',
       },
     );
 

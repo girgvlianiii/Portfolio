@@ -112,6 +112,105 @@ export const translations = {
       ctaAccent: 'SOMETHING GOOD.',
       ctaButton: 'GET IN TOUCH ↗',
     },
+    about: {
+      heroTop: 'GET TO KNOW ME / 2026',
+      heroIndex: '01 — THE PERSON',
+      heroEyebrow: 'A DEVELOPER WITH CURIOSITY',
+      heroGreeting: "HEY, I'M",
+      heroDescription:
+        'Frontend developer in progress. Curious by nature, design-focused by choice, and always building something new.',
+      stickerTop: 'CURRENTLY',
+      stickerMain: 'LEARNING & BUILDING',
+      stickerBottom: 'TBILISI, GEORGIA ↗',
+      heroScroll: 'SCROLL TO GET THE STORY',
+
+      originMarker: '01 / THE BEGINNING',
+      originMarkerRight: 'EVERYTHING STARTED SOMEWHERE',
+      originEyebrow: 'A LITTLE BACKSTORY',
+      originTitle: 'IT STARTED',
+      originTitleAccent: 'WITH IRON MAN.',
+      originAge: 'AGE 07 · FIRST INSPIRATION',
+      originParagraph1:
+        "I was seven when I first watched Iron Man. I've always liked computers, but seeing technology presented that way made me even more curious about what you could create with it.",
+      originParagraph2:
+        'That curiosity eventually led me to programming. What started as an interest in computers became something I wanted to understand, learn and build with.',
+      originNoteLabel: 'THE SPARK',
+      originNote: 'FROM WATCHING TECHNOLOGY TO BUILDING WITH IT.',
+
+      journeyMarker: '02 / THE JOURNEY',
+      journeyMarkerRight: 'ONE STEP AT A TIME',
+      journeyTitle: 'LEARNING BY',
+      journeyTitleAccent: 'BUILDING.',
+      journeyDescription:
+        "I joined IT Academy STEP to study full-stack development. Here's how my frontend journey has unfolded so far.",
+
+      timeline1Label: 'THE FOUNDATION',
+      timeline1Title: 'HTML & SCSS',
+      timeline1Description:
+        'Learning how websites are structured and styled, building the foundation for everything that followed.',
+      timeline1Tag: 'STRUCTURE · STYLE',
+
+      timeline2Label: 'MAKING THINGS WORK',
+      timeline2Title: 'JAVASCRIPT',
+      timeline2Description:
+        'Moving beyond static pages and learning how to make interfaces interactive and functional.',
+      timeline2Tag: 'LOGIC · INTERACTION',
+
+      timeline3Label: 'GOING FURTHER',
+      timeline3Title: 'TYPESCRIPT & ANGULAR',
+      timeline3Description:
+        'Exploring component-based development, application architecture, routing and building larger projects.',
+      timeline3Tag: 'APPLICATIONS · FRAMEWORKS',
+
+      timeline4Label: 'RIGHT NOW',
+      timeline4Title: 'KEEPING THE BASICS STRONG.',
+      timeline4Description:
+        'Deepening my understanding of the fundamentals, experimenting with projects and becoming a better developer.',
+      timeline4Tag: 'IN PROGRESS ↗',
+
+      philosophyMarker: '03 / HOW I THINK',
+      philosophyMarkerRight: 'MY APPROACH TO DEVELOPMENT',
+      philosophyEyebrow: 'A SMALL THING I BELIEVE IN',
+      philosophyTitle1: 'FRAMEWORKS',
+      philosophyTitle2: 'CHANGE.',
+      philosophyTitle3: 'FUNDAMENTALS',
+      philosophyTitle4: 'STAY.',
+      philosophyDescription:
+        "I'm focused on understanding HTML, CSS and JavaScript rather than relying on frameworks to do everything for me. Tools will evolve, but knowing the fundamentals gives me something solid to build on.",
+
+      approach1Title: 'DESIGN MATTERS.',
+      approach1Description:
+        'I care about visual details, layouts, typography and making interfaces feel intentional.',
+      approach2Title: 'KEEP IT SIMPLE.',
+      approach2Description:
+        "Users shouldn't have to figure out how a website works. Good experiences should feel natural.",
+      approach3Title: 'ALWAYS EXPERIMENT.',
+      approach3Description:
+        'Every project is a chance to try something new, learn a skill and improve my process.',
+
+      outsideMarker: '04 / OUTSIDE THE SCREEN',
+      outsideMarkerRight: 'THE OTHER SIDE OF ME',
+      outsideTitle: 'NOT JUST',
+      outsideTitleAccent: 'ABOUT CODE.',
+      outsideDescription:
+        "When I'm not building websites, you'll probably find me doing one of these things.",
+
+      interest1Label: 'PLAYER ONE',
+      interest1Title: 'GAMING.',
+      interest2Label: 'ONE MORE EPISODE',
+      interest2Title: 'MOVIES & TV.',
+      interest3Label: 'EVERY NOW AND THEN',
+      interest3Title: 'ANIME.',
+      interest4Label: 'SHOW UP. PUT IN THE WORK.',
+      interest4Title: 'THE GYM.',
+
+      contactEyebrow: "05 / WHAT'S NEXT?",
+      contactTitle: 'READY FOR',
+      contactTitleAccent: 'THE NEXT LEVEL.',
+      contactDescription:
+        "I'm looking for my first professional frontend development opportunity. Somewhere I can contribute, learn from others and keep growing.",
+      contactButton: "LET'S TALK",
+    },
   },
 
   ka: {
@@ -228,6 +327,105 @@ export const translations = {
       ctaTitle: 'შევქმნათ',
       ctaAccent: 'რაღაც კარგი.',
       ctaButton: 'დამიკავშირდი ↗',
+    },
+    about: {
+      heroTop: 'ჩემ შესახებ / 2026',
+      heroIndex: '01 — პიროვნება',
+      heroEyebrow: 'ცნობისმოყვარე დეველოპერი',
+      heroGreeting: 'გამარჯობა, მე ვარ',
+      heroDescription:
+        'დამწყები ფრონტენდ დეველოპერი. ბუნებით ცნობისმოყვარე, დიზაინზე ორიენტირებული და მუდმივად ახალი პროექტების შექმნის პროცესში.',
+      stickerTop: 'ამჟამად',
+      stickerMain: 'სწავლა და შექმნა',
+      stickerBottom: 'თბილისი, საქართველო ↗',
+      heroScroll: 'ჩამოყევი ჩემი ისტორიის გასაცნობად',
+
+      originMarker: '01 / დასაწყისი',
+      originMarkerRight: 'ყველაფერს თავისი დასაწყისი აქვს',
+      originEyebrow: 'ცოტა რამ ჩემს წარსულზე',
+      originTitle: 'ყველაფერი დაიწყო',
+      originTitleAccent: 'IRON MAN-ით.',
+      originAge: '7 წლის ასაკში · პირველი შთაგონება',
+      originParagraph1:
+        'შვიდი წლის ვიყავი, როდესაც პირველად ვუყურე Iron Man-ს. კომპიუტერები ყოველთვის მაინტერესებდა, თუმცა ტექნოლოგიის ამგვარად დანახვამ კიდევ უფრო გამიჩინა სურვილი, გამეგო, რისი შექმნა შეიძლებოდა მისი დახმარებით.',
+      originParagraph2:
+        'ამ ცნობისმოყვარეობამ საბოლოოდ პროგრამირებამდე მიმიყვანა. ის, რაც კომპიუტერებისადმი უბრალო ინტერესით დაიწყო, გადაიქცა სურვილად, მესწავლა, გამეგო და თავადაც შემექმნა რაღაც ახალი.',
+      originNoteLabel: 'პირველი ნაპერწკალი',
+      originNote: 'ტექნოლოგიის ყურებიდან მისით შექმნამდე.',
+
+      journeyMarker: '02 / ჩემი გზა',
+      journeyMarkerRight: 'ნაბიჯ-ნაბიჯ',
+      journeyTitle: 'სწავლა',
+      journeyTitleAccent: 'შექმნით.',
+      journeyDescription:
+        'სრული ციკლის ვებდეველოპმენტის შესასწავლად IT Academy STEP-ში ჩავაბარე. აი, როგორ განვითარდა ჩემი ფრონტენდ გზა დღემდე.',
+
+      timeline1Label: 'საფუძვლები',
+      timeline1Title: 'HTML & SCSS',
+      timeline1Description:
+        'ვებსაიტების სტრუქტურისა და სტილის შესწავლა — საფუძველი ყველაფრისთვის, რაც შემდეგ ვისწავლე.',
+      timeline1Tag: 'სტრუქტურა · სტილი',
+
+      timeline2Label: 'ფუნქციონალის შექმნა',
+      timeline2Title: 'JAVASCRIPT',
+      timeline2Description:
+        'სტატიკური გვერდების მიღმა გასვლა და ინტერაქციული, ფუნქციური ინტერფეისების შექმნის სწავლა.',
+      timeline2Tag: 'ლოგიკა · ინტერაქცია',
+
+      timeline3Label: 'შემდეგი ნაბიჯი',
+      timeline3Title: 'TYPESCRIPT & ANGULAR',
+      timeline3Description:
+        'კომპონენტებზე დაფუძნებული დეველოპმენტის, აპლიკაციის არქიტექტურის, მარშრუტიზაციისა და მასშტაბური პროექტების შესწავლა.',
+      timeline3Tag: 'აპლიკაციები · ფრეიმვორკები',
+
+      timeline4Label: 'ამჟამად',
+      timeline4Title: 'საფუძვლების გაღრმავება.',
+      timeline4Description:
+        'ფუნდამენტური ცოდნის გაღრმავება, ახალ პროექტებზე მუშაობა და მუდმივი განვითარება.',
+      timeline4Tag: 'მუშავდება ↗',
+
+      philosophyMarker: '03 / ჩემი ხედვა',
+      philosophyMarkerRight: 'ჩემი მიდგომა დეველოპმენტისადმი',
+      philosophyEyebrow: 'ერთი რამ, რისიც მჯერა',
+      philosophyTitle1: 'ფრეიმვორკები',
+      philosophyTitle2: 'იცვლება.',
+      philosophyTitle3: 'საფუძვლები',
+      philosophyTitle4: 'რჩება.',
+      philosophyDescription:
+        'ჩემთვის მნიშვნელოვანია HTML-ის, CSS-ისა და JavaScript-ის გააზრება და არა მხოლოდ ფრეიმვორკებზე დაყრდნობა. ხელსაწყოები შეიცვლება, მაგრამ საფუძვლების ცოდნა ყოველთვის მექნება, რაზეც ახალი ცოდნის დაშენებას შევძლებ.',
+
+      approach1Title: 'დიზაინს მნიშვნელობა აქვს.',
+      approach1Description:
+        'ყურადღებას ვაქცევ ვიზუალურ დეტალებს, განლაგებას, ტიპოგრაფიასა და გააზრებული ინტერფეისების შექმნას.',
+      approach2Title: 'მარტივად გააკეთე.',
+      approach2Description:
+        'მომხმარებელს არ უნდა უწევდეს იმის გარკვევა, თუ როგორ მუშაობს ვებსაიტი. კარგი გამოცდილება ბუნებრივი უნდა იყოს.',
+      approach3Title: 'ყოველთვის სცადე ახალი.',
+      approach3Description:
+        'ყოველი პროექტი ახალი იდეის გამოცდის, უნარის შესწავლისა და საკუთარი პროცესის გაუმჯობესების შესაძლებლობაა.',
+
+      outsideMarker: '04 / ეკრანის მიღმა',
+      outsideMarkerRight: 'ჩემი მეორე მხარე',
+      outsideTitle: 'მხოლოდ',
+      outsideTitleAccent: 'კოდით არა.',
+      outsideDescription:
+        'როცა ვებსაიტებს არ ვქმნი, დიდი ალბათობით, ამ საქმიანობებიდან ერთ-ერთით ვარ დაკავებული.',
+
+      interest1Label: 'მოთამაშე ნომერი ერთი',
+      interest1Title: 'თამაშები.',
+      interest2Label: 'კიდევ ერთი ეპიზოდი',
+      interest2Title: 'ფილმები და სერიალები.',
+      interest3Label: 'დროდადრო',
+      interest3Title: 'ანიმე.',
+      interest4Label: 'მიზანდასახულობა და შრომა',
+      interest4Title: 'ვარჯიში.',
+
+      contactEyebrow: '05 / რა იქნება შემდეგ?',
+      contactTitle: 'მზად ვარ',
+      contactTitleAccent: 'შემდეგი ნაბიჯისთვის.',
+      contactDescription:
+        'ვეძებ ჩემს პირველ პროფესიულ შესაძლებლობას ფრონტენდ დეველოპმენტის მიმართულებით — ადგილს, სადაც შევძლებ ჩემი წვლილის შეტანას, სხვებისგან სწავლასა და განვითარებას.',
+      contactButton: 'დავილაპარაკოთ',
     },
   },
 } as const;
