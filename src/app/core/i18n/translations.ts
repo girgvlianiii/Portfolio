@@ -19,6 +19,22 @@ export const translations = {
       menu: 'MENU',
       close: 'CLOSE',
     },
+
+    footer: {
+      status: 'OPEN TO OPPORTUNITIES',
+      location: 'TBILISI, GEORGIA · 2026',
+      headline: 'GOT A PROJECT',
+      headlineAccent: 'IN MIND',
+      cta: "LET'S TALK",
+      description: 'Building things for the web. Always learning, always creating.',
+      github: 'GITHUB',
+      linkedin: 'LINKEDIN',
+      email: 'EMAIL',
+      bottomTitle: 'STAY CURIOUS.',
+      copyright: '© 2026 JIGGY. ALL RIGHTS RESERVED.',
+      backToTop: 'BACK TO TOP',
+      madeWith: 'MADE WITH INTENTION.',
+    },
   },
 
   ka: {
@@ -40,6 +56,22 @@ export const translations = {
       scroll: 'დაათვალიერე ↓',
       menu: 'მენიუ',
       close: 'დახურვა',
+    },
+
+    footer: {
+      status: 'ღია ვარ ახალი შესაძლებლობებისთვის',
+      location: 'თბილისი, საქართველო · 2026',
+      headline: 'გაქვს პროექტი',
+      headlineAccent: 'ჩაფიქრებული',
+      cta: 'დავილაპარაკოთ',
+      description: 'ვქმნი ვებისთვის. მუდმივად ვსწავლობ და ვქმნი ახალს.',
+      github: 'GITHUB',
+      linkedin: 'LINKEDIN',
+      email: 'ელფოსტა',
+      bottomTitle: 'იყავი ცნობისმოყვარე.',
+      copyright: '© 2026 JIGGY. ყველა უფლება დაცულია.',
+      backToTop: 'თავში დაბრუნება',
+      madeWith: 'შექმნილია გააზრებულად.',
     },
   },
 } as const;
