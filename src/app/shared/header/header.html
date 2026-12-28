@@ -1,75 +1,85 @@
 
 <header class="header">
   <div class="header__top">
-    <a routerLink="/" class="header__logo">
-      jiggy<span>®</span>
-    </a>
+    <a routerLink="/" class="header__logo"> jiggy<span>®</span> </a>
 
     <div class="header__meta">
       <span class="header__dot"></span>
-      <span>PERSONAL PORTFOLIO</span>
+      <span>{{ text().header.portfolio }}</span>
       <span class="header__year">© 2026</span>
     </div>
 
     <div class="header__tag">
-      FRONTEND DEVELOPER
+      {{ text().header.developer }}
     </div>
+
+    <button
+      class="header__language"
+      (click)="toggleLanguage()"
+      [attr.aria-label]="language() === 'en' ? 'Switch to Georgian' : 'Switch to English'"
+    >
+      {{ language() === 'en' ? 'KA' : 'EN' }}
+    </button>
   </div>
 
   <div class="header__main">
     <div class="header__intro">
-      <span class="header__eyebrow">WELCOME TO MY LITTLE CORNER OF THE WEB</span>
+      <span class="header__eyebrow">
+        {{ text().header.eyebrow }}
+      </span>
 
       <h1>
-        NOT HERE TO
-        <span>BLEND IN<span class="header__period">.</span></span>
+        {{ text().header.title }}
+        <span>
+          {{ text().header.titleAccent }}
+          <span class="header__period">.</span>
+        </span>
       </h1>
 
       <p>
-        I design and build digital experiences,
-        one line of code at a time.
+        {{ text().header.description }}
       </p>
 
       <a routerLink="/projects" class="header__explore">
-        EXPLORE MY WORK
+        {{ text().header.explore }}
         <span>↗</span>
       </a>
     </div>
 
     <div class="header__graphic">
       <span class="header__graphic-star">✳</span>
-      <span class="header__graphic-text">THINK<br>MAKE<br>REPEAT.</span>
+
+      <span class="header__graphic-text">
+        {{ text().header.think }}<br />
+        {{ text().header.make }}<br />
+        {{ text().header.repeat }}
+      </span>
+
       <span class="header__graphic-number">01—04</span>
     </div>
   </div>
 
   <div class="header__bottom">
-    <nav class="header__nav"
-         [class.header__nav--open]="menuOpen()">
-
-      <a routerLink="/"
-         routerLinkActive="active"
-         [routerLinkActiveOptions]="{ exact: true }"
-         (click)="closeMenu()">
-        <span>01</span> HOME
+    <nav class="header__nav" [class.header__nav--open]="menuOpen()">
+      <a
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        (click)="closeMenu()"
+      >
+        <span>01</span> {{ text().header.home }}
       </a>
 
-      <a routerLink="/projects"
-         routerLinkActive="active"
-         (click)="closeMenu()">
-        <span>02</span> PROJECTS
+      <a routerLink="/projects" routerLinkActive="active" (click)="closeMenu()">
+        <span>02</span> {{ text().header.projects }}
       </a>
 
-      <a routerLink="/about"
-         routerLinkActive="active"
-         (click)="closeMenu()">
-        <span>03</span> ABOUT
+      <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">
+        <span>03</span> {{ text().header.about }}
       </a>
 
-      <a routerLink="/contact"
-         routerLinkActive="active"
-         (click)="closeMenu()">
-        <span>04</span> CONTACT
+      <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+        <span>04</span> {{ text().header.contact }}
       </a>
     </nav>
 
@@ -77,15 +87,20 @@
       class="header__menu"
       (click)="toggleMenu()"
       [attr.aria-expanded]="menuOpen()"
-      aria-label="Toggle navigation">
-      <span>{{ menuOpen() ? 'CLOSE' : 'MENU' }}</span>
+      aria-label="Toggle navigation"
+    >
+      <span>
+        {{ menuOpen() ? text().header.close : text().header.menu }}
+      </span>
+
       <span class="header__menu-icon">
         {{ menuOpen() ? '×' : '+' }}
       </span>
     </button>
 
     <span class="header__bottom-note">
-      SCROLL AROUND ↓
+      {{ text().header.scroll }}
     </span>
   </div>
 </header>
+

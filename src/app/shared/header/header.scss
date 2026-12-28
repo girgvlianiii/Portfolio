@@ -1,4 +1,9 @@
-
+:host-context(html[lang='ka']) {
+  .header__intro h1 {
+    line-height: 1.25;
+    padding-bottom: 0.12em;
+  }
+}
 .header {
   padding: 1.5rem var(--page-padding) 0;
   position: relative;
@@ -6,10 +11,33 @@
 
   animation: header-enter 800ms var(--ease-smooth) both;
 
+  // Language switch
+  &__language {
+    border: 1px solid var(--color-border);
+    background: transparent;
+    color: var(--color-ink);
+    padding: 0.65rem 0.9rem;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 300ms var(--ease-smooth);
+
+    &:hover {
+      background: var(--color-blue);
+      border-color: var(--color-blue);
+      color: white;
+      transform: translateY(-3px);
+    }
+  }
+
+  // Header top
   &__top {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 1rem;
     padding-bottom: 1.5rem;
     border-bottom: 1px solid var(--color-border);
     animation: header-fade-down 700ms 100ms var(--ease-smooth) both;
@@ -57,6 +85,7 @@
   &__dot {
     width: 9px;
     height: 9px;
+    flex-shrink: 0;
     background: var(--color-orange);
     border-radius: 50%;
     box-shadow: 0 0 0 4px rgba(255, 112, 79, 0.15);
@@ -88,6 +117,7 @@
   &__intro {
     position: relative;
     z-index: 1;
+    min-width: 0;
   }
 
   &__eyebrow {
@@ -97,6 +127,7 @@
     font-weight: 700;
     letter-spacing: 0.1em;
     color: var(--color-muted);
+    line-height: 1.6;
     animation: header-fade-up 700ms 200ms var(--ease-smooth) both;
   }
 
@@ -172,7 +203,8 @@
     transition:
       border-radius 600ms var(--ease-smooth),
       transform 600ms var(--ease-smooth);
-    animation: graphic-enter 1s 350ms var(--ease-smooth) both,
+    animation:
+      graphic-enter 1s 350ms var(--ease-smooth) both,
       graphic-float 6s 1.5s ease-in-out infinite;
 
     &:hover {
@@ -273,8 +305,37 @@
   }
 }
 
-// Keyframes
+// Georgian typography
+:host-context(html[lang='ka']) {
+  .header {
+    &__meta,
+    &__tag,
+    &__eyebrow,
+    &__bottom-note {
+      letter-spacing: 0;
+    }
 
+    h1 {
+      letter-spacing: -0.045em;
+      line-height: 1.05;
+    }
+
+    &__graphic-text {
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+
+    &__nav a {
+      letter-spacing: 0;
+    }
+
+    &__explore {
+      letter-spacing: 0;
+    }
+  }
+}
+
+// Keyframes
 @keyframes header-enter {
   from {
     opacity: 0;
@@ -331,7 +392,8 @@
 }
 
 @keyframes graphic-float {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0) rotate(5deg);
   }
   50% {
@@ -376,7 +438,8 @@
 }
 
 @keyframes dot-pulse {
-  0%, 100% {
+  0%,
+  100% {
     box-shadow: 0 0 0 4px rgba(255, 112, 79, 0.15);
   }
   50% {
@@ -415,6 +478,8 @@
 @media (max-width: 650px) {
   .header {
     &__top {
+      flex-wrap: wrap;
+      gap: 0.8rem;
       padding-bottom: 1rem;
     }
 
@@ -422,7 +487,13 @@
       font-size: 2rem;
     }
 
+    &__language {
+      margin-left: auto;
+    }
+
     &__meta {
+      order: 3;
+      width: 100%;
       font-size: 0.6rem;
     }
 
@@ -439,6 +510,12 @@
 
     h1 {
       font-size: clamp(3.3rem, 12vw, 5.5rem);
+      overflow-wrap: anywhere;
+    }
+
+    &__eyebrow {
+      max-width: 100%;
+      line-height: 1.6;
     }
 
     &__graphic {
