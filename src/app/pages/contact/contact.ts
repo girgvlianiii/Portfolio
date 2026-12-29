@@ -1,9 +1,10 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ScrollReveal } from '../../shared/directives/scroll-reveal';
 import { EmailService } from '../../shared/services/email-service';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { LanguageService } from '../../core/i18n/language-service';
+import { SeoService } from '../../shared/services/seo';
 
 @Component({
   selector: 'app-contact',
@@ -11,10 +12,24 @@ import { LanguageService } from '../../core/i18n/language-service';
   templateUrl: './contact.html',
   styleUrl: './contact.scss',
 })
-export class Contact {
+export class Contact implements OnInit {
   private fb = inject(FormBuilder);
   private emailService = inject(EmailService);
   private languageService = inject(LanguageService);
+  private seo = inject(SeoService);
+
+  ngOnInit(): void {
+    this.seo.updateTitle('Contact — jiggy®');
+
+    this.seo.updateMeta(
+      'Get in touch with Grigol Girgvliani, a front-end developer from Tbilisi, Georgia, for collaborations and opportunities.',
+    );
+
+    this.seo.updateOpenGraph(
+      'Contact — jiggy®',
+      'Have a project or opportunity in mind? Get in touch with Grigol.',
+    );
+  }
 
   text = this.languageService.text;
 
